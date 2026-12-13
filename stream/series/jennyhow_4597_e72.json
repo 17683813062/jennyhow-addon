@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第73集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261208/13199_41715bbc/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4597-72"
+      }
+    }
+  ]
+}

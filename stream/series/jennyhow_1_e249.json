@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "20261212期 · 云播资源",
+      "url": "https://player.yzzyvip-35.com/20261213/22189_56f1b961/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-1-249"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "E193 · 快播资源",
+      "url": "https://vip.lz-cdn12.com/20230424/7437_9aed79f4/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-1962-0"
+      }
+    }
+  ]
+}

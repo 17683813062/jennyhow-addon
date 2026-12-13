@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第02集 · 云播资源",
+      "url": "https://svip.yzzy33-play.vip/20261206/23844_77ee059a/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4705-1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_4679",
+    "type": "movie",
+    "name": "驱魔俱乐部",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg"
+    },
+    "description": "seal Palja Girls' High School been broken",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国电影"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "정주"
+      },
+      {
+        "role": "主演",
+        "name": "内详"
+      }
+    ]
+  }
+}

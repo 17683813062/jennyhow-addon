@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第12集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261130/12682_fbfc38a1/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4638-11"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第06集 · 云播资源",
+      "url": "https://svip.yzzy33-play.vip/20261206/23806_5b6f6f2d/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4648-5"
+      }
+    }
+  ]
+}

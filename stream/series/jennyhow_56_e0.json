@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "E146.220723 · 快播资源",
+      "url": "https://vip.lz-cdn12.com/20220724/795_77994cb0/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-56-0"
+      }
+    }
+  ]
+}

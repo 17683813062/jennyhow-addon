@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第04集 · 快播资源",
+      "url": "https://v.lzcdn31.com/20260730/9106_6c6c9cb0/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4568-3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "jennyhow_4680",
+    "type": "series",
+    "name": "乡村度假2",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
+    },
+    "description": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "未知"
+      },
+      {
+        "role": "主演",
+        "name": "刘在锡, 李栋旭, 南昶熙, 李相二"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4680_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
+      },
+      {
+        "id": "jennyhow_4680_e1",
+        "title": "第02集",
+        "season": 1,
+        "episode": 2,
+        "overview": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
+      },
+      {
+        "id": "jennyhow_4680_e2",
+        "title": "第03集",
+        "season": 1,
+        "episode": 3,
+        "overview": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
+      },
+      {
+        "id": "jennyhow_4680_e3",
+        "title": "第04集",
+        "season": 1,
+        "episode": 4,
+        "overview": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
+      }
+    ]
+  }
+}

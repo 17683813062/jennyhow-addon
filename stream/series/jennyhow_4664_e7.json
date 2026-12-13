@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第08集 · 云播资源",
+      "url": "https://player.yzzy37-play.vip/20261204/6803_a6292668/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4664-7"
+      }
+    }
+  ]
+}

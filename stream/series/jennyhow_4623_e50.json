@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第51集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261209/13224_413ebc14/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4623-50"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "20250301珉豪 · 快播资源",
+      "url": "https://v.cdnlz21.com/20250301/6380_e7e840f3/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-13-0"
+      }
+    }
+  ]
+}

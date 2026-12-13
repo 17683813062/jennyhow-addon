@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_4149",
+    "type": "movie",
+    "name": "驱魔录",
+    "poster": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg"
+    },
+    "description": "battle with demons begins: faith strength save soul?",
+    "releaseInfo": "2025",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "Dong-Chul"
+      },
+      {
+        "role": "主演",
+        "name": "남도형, 최한, 정유정, 김연우"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "故乡2022 (2022) · 快播资源",
+      "url": "https://v.cdnlz4.com/20231220/26247_3a192bdf/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

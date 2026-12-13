@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第06集 · 云播资源",
+      "url": "https://cdn.yzzy30-play.com/20261129/62353_5546f345/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4671-5"
+      }
+    }
+  ]
+}

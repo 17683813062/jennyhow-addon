@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "夏天的照相机 (2025) · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20260827/9820_a3799a2b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

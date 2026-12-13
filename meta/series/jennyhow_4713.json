@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4713",
+    "type": "series",
+    "name": "梦响年代",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+    },
+    "description": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "最新韩剧"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "李允正"
+      },
+      {
+        "role": "主演",
+        "name": "宋慧乔, 孔刘, 金雪炫, 车胜元, 李荷妮, 金正宇, 罗文姬, 金国熙"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4713_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+      },
+      {
+        "id": "jennyhow_4713_e3",
+        "title": "第04集",
+        "season": 1,
+        "episode": 4,
+        "overview": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+      },
+      {
+        "id": "jennyhow_4713_e4",
+        "title": "第05集",
+        "season": 1,
+        "episode": 5,
+        "overview": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+      },
+      {
+        "id": "jennyhow_4713_e5",
+        "title": "第06集",
+        "season": 1,
+        "episode": 6,
+        "overview": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+      },
+      {
+        "id": "jennyhow_4713_e6",
+        "title": "第07集",
+        "season": 1,
+        "episode": 7,
+        "overview": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+      },
+      {
+        "id": "jennyhow_4713_e7",
+        "title": "第08集",
+        "season": 1,
+        "episode": 8,
+        "overview": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg"
+      }
+    ]
+  }
+}

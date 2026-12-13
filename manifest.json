@@ -1,0 +1,131 @@
+{
+  "id": "org.example.jennyhow",
+  "version": "1.1.0",
+  "name": "韩小圈影视",
+  "description": "韩小圈影视 · 零后端静态插件：播放地址直连 CDN，浏览器直接流式播放，无需代理与服务器。",
+  "logo": "https://17683813062.github.io/jennyhow-addon/assets/logo.png",
+  "background": "https://17683813062.github.io/jennyhow-addon/assets/background.png",
+  "contactEmail": "you@example.com",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "jennyhow_"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "jennyhow_"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "cat1-movie",
+      "name": "最新韩剧 · 电影",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "cat1-series",
+      "name": "最新韩剧 · 剧集",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "cat2-movie",
+      "name": "韩国电影 · 电影",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "cat2-series",
+      "name": "韩国电影 · 剧集",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "cat3-movie",
+      "name": "韩国综艺 · 电影",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "cat3-series",
+      "name": "韩国综艺 · 剧集",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "cat4-movie",
+      "name": "韩国动漫 · 电影",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "cat4-series",
+      "name": "韩国动漫 · 剧集",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "adult": false,
+    "p2p": false
+  }
+}

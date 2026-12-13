@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_2579",
+    "type": "movie",
+    "name": "宝露露剧场版：龙城堡大冒险",
+    "poster": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20230625-1/7f07adc0d80dcfaf2d1ebeb441655694.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20230625-1/7f07adc0d80dcfaf2d1ebeb441655694.jpg"
+    },
+    "description": "Pororo friends back! This time, they present exciting adventures friendship Hammer",
+    "releaseInfo": "2022",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "강승훈 KANG Seunghun, 윤제완"
+      },
+      {
+        "role": "主演",
+        "name": "内详"
+      }
+    ]
+  }
+}

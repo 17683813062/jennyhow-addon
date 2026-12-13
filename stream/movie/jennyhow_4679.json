@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "驱魔俱乐部 (2026) · 云播资源",
+      "url": "https://cdn.yzzy31-play.com/20261121/29411_c0da4373/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

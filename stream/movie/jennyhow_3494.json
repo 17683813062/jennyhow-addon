@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "啪嗒啪嗒 (2012) · 快播资源",
+      "url": "https://vip.lzcdn2.com/20220605/8549_fb838e14/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

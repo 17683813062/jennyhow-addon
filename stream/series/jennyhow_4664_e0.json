@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第01集 · 云播资源",
+      "url": "https://cdn.yzzy30-play.com/20261112/61550_76f0c4ec/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4664-0"
+      }
+    }
+  ]
+}

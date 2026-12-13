@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "20261114尹净汉 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261114/18206_e7d357ad/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-13-40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "jennyhow_4699",
+    "type": "series",
+    "name": "只是异性朋友",
+    "poster": {
+      "type": "poster",
+      "url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937207771.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937207771.jpg"
+    },
+    "description": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "罗暎锡"
+      },
+      {
+        "role": "主演",
+        "name": "李瑞镇, 韩志旼, 金容建, 朴正淑, 俞定延, 李周宪"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4699_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松",
+        "thumbnail": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937207771.jpg"
+      },
+      {
+        "id": "jennyhow_4699_e1",
+        "title": "第02集",
+        "season": 1,
+        "episode": 2,
+        "overview": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松",
+        "thumbnail": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937207771.jpg"
+      },
+      {
+        "id": "jennyhow_4699_e2",
+        "title": "第03集",
+        "season": 1,
+        "episode": 3,
+        "overview": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松",
+        "thumbnail": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937207771.jpg"
+      }
+    ]
+  }
+}

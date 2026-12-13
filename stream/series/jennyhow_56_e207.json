@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "E353.261121 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261122/18526_b7f90369/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-56-207"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4064",
+    "type": "series",
+    "name": "小企鹅宝露露",
+    "poster": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+    },
+    "description": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+    "releaseInfo": "2011",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "CONIX EntertainmentCo"
+      },
+      {
+        "role": "主演",
+        "name": "宝露露, 无露比, 无可龙, 艾迪, 波比"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4064_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+        "thumbnail": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+      },
+      {
+        "id": "jennyhow_4064_e26",
+        "title": "第27集",
+        "season": 1,
+        "episode": 27,
+        "overview": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+        "thumbnail": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+      },
+      {
+        "id": "jennyhow_4064_e27",
+        "title": "第28集",
+        "season": 1,
+        "episode": 28,
+        "overview": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+        "thumbnail": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+      },
+      {
+        "id": "jennyhow_4064_e28",
+        "title": "第29集",
+        "season": 1,
+        "episode": 29,
+        "overview": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+        "thumbnail": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+      },
+      {
+        "id": "jennyhow_4064_e29",
+        "title": "第30集",
+        "season": 1,
+        "episode": 30,
+        "overview": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+        "thumbnail": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+      },
+      {
+        "id": "jennyhow_4064_e30",
+        "title": "第31集",
+        "season": 1,
+        "episode": 31,
+        "overview": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+        "thumbnail": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
+      }
+    ]
+  }
+}

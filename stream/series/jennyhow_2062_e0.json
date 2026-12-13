@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "E32 · 快播资源",
+      "url": "https://vip.lz-cdn11.com/20220617/8704_a17ab515/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-2062-0"
+      }
+    }
+  ]
+}

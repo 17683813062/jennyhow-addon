@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第26集 · 快播资源",
+      "url": "https://vip1.lz-cdn5.com/20220415/7990_c7cb317b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-3933-25"
+      }
+    }
+  ]
+}

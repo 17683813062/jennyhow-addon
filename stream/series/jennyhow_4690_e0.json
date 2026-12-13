@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第01集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261125/12521_1632548e/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4690-0"
+      }
+    }
+  ]
+}

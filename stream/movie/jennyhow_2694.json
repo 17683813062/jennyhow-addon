@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "柔美的细胞小将(电影版) (2024) · 云播资源",
+      "url": "https://yzzy21.playback-speed.com/20240721/37527_c1d06635/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

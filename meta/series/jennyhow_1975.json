@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_1975",
+    "type": "series",
+    "name": "看脸时代",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+    },
+    "description": "的两具身体之间切换",
+    "releaseInfo": "2022",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "内详"
+      },
+      {
+        "role": "主演",
+        "name": "沈圭赫, 韩信, 柳承坤, 黄长荣, Jae-heon Jeong, Seung-gone, Shim Kyu-hyuk, Doh-hyeong, Moon-young"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_1975_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "的两具身体之间切换",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+      },
+      {
+        "id": "jennyhow_1975_e3",
+        "title": "第04集",
+        "season": 1,
+        "episode": 4,
+        "overview": "的两具身体之间切换",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+      },
+      {
+        "id": "jennyhow_1975_e4",
+        "title": "第05集",
+        "season": 1,
+        "episode": 5,
+        "overview": "的两具身体之间切换",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+      },
+      {
+        "id": "jennyhow_1975_e5",
+        "title": "第06集",
+        "season": 1,
+        "episode": 6,
+        "overview": "的两具身体之间切换",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+      },
+      {
+        "id": "jennyhow_1975_e6",
+        "title": "第07集",
+        "season": 1,
+        "episode": 7,
+        "overview": "的两具身体之间切换",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+      },
+      {
+        "id": "jennyhow_1975_e7",
+        "title": "第08集",
+        "season": 1,
+        "episode": 8,
+        "overview": "的两具身体之间切换",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
+      }
+    ]
+  }
+}

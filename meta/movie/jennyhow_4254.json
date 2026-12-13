@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_4254",
+    "type": "movie",
+    "name": "在国外",
+    "poster": {
+      "type": "poster",
+      "url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg"
+    },
+    "description": "boyfriend, barely speak English, embarks overseas trip with girlfrien",
+    "releaseInfo": "2023",
+    "country": "韩国",
+    "genres": [
+      "韩国电影"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "乔瓦尼·付牟"
+      },
+      {
+        "role": "主演",
+        "name": "张成范, Youngjoo, 克里斯·卡尔森, 托尼·登曼, Alan Johnson, Rylee Kuberra, Arden Michalec"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第52集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261210/13281_1eb455c8/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4623-51"
+      }
+    }
+  ]
+}

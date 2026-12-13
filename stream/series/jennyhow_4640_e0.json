@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第01集 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261018/17118_18415a6b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4640-0"
+      }
+    }
+  ]
+}

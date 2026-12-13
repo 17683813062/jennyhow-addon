@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_3494",
+    "type": "movie",
+    "name": "啪嗒啪嗒",
+    "poster": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220605-1/aa1741d52196353ed5fe7bf2afff8192.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220605-1/aa1741d52196353ed5fe7bf2afff8192.jpg"
+    },
+    "description": "一条生活在海洋里的马鲛鱼被渔网捕捉，而后被困在了一家海鲜餐馆的水箱里。。跟水箱里其他来自渔场的鱼不同，悲",
+    "releaseInfo": "2012",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "李大喜"
+      },
+      {
+        "role": "主演",
+        "name": "金贤智, 안영미, 현경수, 이호산, 시영준"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4611",
+    "type": "series",
+    "name": "惠‘sCLUB",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+    },
+    "description": "惠‘sCLUB",
+    "releaseInfo": "2024",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "未知"
+      },
+      {
+        "role": "主演",
+        "name": "李惠利"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4611_e0",
+        "title": "曹政奭「中字」",
+        "season": 1,
+        "episode": 1,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+      },
+      {
+        "id": "jennyhow_4611_e36",
+        "title": "20260925期",
+        "season": 1,
+        "episode": 37,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+      },
+      {
+        "id": "jennyhow_4611_e37",
+        "title": "20261016期",
+        "season": 1,
+        "episode": 38,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+      },
+      {
+        "id": "jennyhow_4611_e38",
+        "title": "20261113期",
+        "season": 1,
+        "episode": 39,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+      },
+      {
+        "id": "jennyhow_4611_e39",
+        "title": "20261120期",
+        "season": 1,
+        "episode": 40,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+      },
+      {
+        "id": "jennyhow_4611_e40",
+        "title": "20261211期",
+        "season": 1,
+        "episode": 41,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
+      }
+    ]
+  }
+}

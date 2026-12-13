@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "jennyhow_4698",
+    "type": "series",
+    "name": "恋爱兄妹2",
+    "poster": {
+      "type": "poster",
+      "url": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+    },
+    "description": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "李真姝"
+      },
+      {
+        "role": "主演",
+        "name": "韩惠珍, Code Kunst, 曹薇娟, 祖拿芬·汤拿, 帕特里夏·伊翁比"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4698_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+      },
+      {
+        "id": "jennyhow_4698_e1",
+        "title": "第02集",
+        "season": 1,
+        "episode": 2,
+        "overview": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+      },
+      {
+        "id": "jennyhow_4698_e2",
+        "title": "第03集",
+        "season": 1,
+        "episode": 3,
+        "overview": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+      },
+      {
+        "id": "jennyhow_4698_e3",
+        "title": "第04集",
+        "season": 1,
+        "episode": 4,
+        "overview": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+      },
+      {
+        "id": "jennyhow_4698_e4",
+        "title": "第05集",
+        "season": 1,
+        "episode": 5,
+        "overview": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
+      }
+    ]
+  }
+}

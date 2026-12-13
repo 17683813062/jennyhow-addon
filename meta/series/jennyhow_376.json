@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_376",
+    "type": "series",
+    "name": "爱情的温度",
+    "poster": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+    },
+    "description": "爱情的温度",
+    "releaseInfo": "2017",
+    "country": "韩国",
+    "genres": [
+      "最新韩剧"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "南健"
+      },
+      {
+        "role": "主演",
+        "name": "徐玄振, 梁世宗, 金材昱, 曹宝儿, 沈熙燮, 宋英奎, 池一株, 李初熙, 李美淑, 安内相, 鲜于在德"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_376_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+      },
+      {
+        "id": "jennyhow_376_e28",
+        "title": "第31-32集",
+        "season": 1,
+        "episode": 29,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+      },
+      {
+        "id": "jennyhow_376_e29",
+        "title": "第33-34集",
+        "season": 1,
+        "episode": 30,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+      },
+      {
+        "id": "jennyhow_376_e30",
+        "title": "第35-36集",
+        "season": 1,
+        "episode": 31,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+      },
+      {
+        "id": "jennyhow_376_e31",
+        "title": "第37-38集",
+        "season": 1,
+        "episode": 32,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+      },
+      {
+        "id": "jennyhow_376_e32",
+        "title": "第39-40集",
+        "season": 1,
+        "episode": 33,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
+      }
+    ]
+  }
+}

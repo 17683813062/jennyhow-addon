@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第02集 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261204/19017_d387e6bf/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4697-1"
+      }
+    }
+  ]
+}

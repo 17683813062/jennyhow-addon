@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第36集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261206/13088_3842ab47/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4570-35"
+      }
+    }
+  ]
+}

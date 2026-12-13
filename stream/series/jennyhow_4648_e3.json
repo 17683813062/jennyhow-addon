@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第04集 · 云播资源",
+      "url": "https://cdn.yzzy30-play.com/20261122/62108_df50c778/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4648-3"
+      }
+    }
+  ]
+}

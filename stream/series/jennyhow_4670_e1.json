@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第02集 · 云播资源",
+      "url": "https://cdn.yzzy30-play.com/20261114/61633_6357ee83/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4670-1"
+      }
+    }
+  ]
+}

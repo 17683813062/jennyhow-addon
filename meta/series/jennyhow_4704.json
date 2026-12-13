@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4704",
+    "type": "series",
+    "name": "唯妆至上2",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+    },
+    "description": "唯妆至上2",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "未知"
+      },
+      {
+        "role": "主演",
+        "name": "金泰妍, 金旼炡, 张度妍, 林娜琏, 林允儿, 郑瑄茉, 徐玉, 李思杯, 李镇洙"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4704_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+      },
+      {
+        "id": "jennyhow_4704_e2",
+        "title": "第03集",
+        "season": 1,
+        "episode": 3,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+      },
+      {
+        "id": "jennyhow_4704_e3",
+        "title": "第04集",
+        "season": 1,
+        "episode": 4,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+      },
+      {
+        "id": "jennyhow_4704_e4",
+        "title": "第05集",
+        "season": 1,
+        "episode": 5,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+      },
+      {
+        "id": "jennyhow_4704_e5",
+        "title": "第06集",
+        "season": 1,
+        "episode": 6,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+      },
+      {
+        "id": "jennyhow_4704_e6",
+        "title": "第07集",
+        "season": 1,
+        "episode": 7,
+        "overview": "",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
+      }
+    ]
+  }
+}

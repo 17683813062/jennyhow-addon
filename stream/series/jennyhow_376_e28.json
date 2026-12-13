@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第31-32集 · 云播资源",
+      "url": "https://player.yzzy37-play.vip/20261211/7514_2c29d89c/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-376-28"
+      }
+    }
+  ]
+}

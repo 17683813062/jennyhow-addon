@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "奇怪的零食店钱天堂 (2026) · 云播资源",
+      "url": "https://player.yzzyvip-35.com/20260807/12970_b1d3a8fb/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

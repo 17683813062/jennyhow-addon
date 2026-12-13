@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第11集 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261121/18499_9de3d539/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4613-10"
+      }
+    }
+  ]
+}

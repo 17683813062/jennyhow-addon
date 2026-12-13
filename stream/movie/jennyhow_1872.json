@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "泰壹 (2021) · 快播资源",
+      "url": "https://vip1.lz-cdn7.com/20221202/12259_dc7decf2/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

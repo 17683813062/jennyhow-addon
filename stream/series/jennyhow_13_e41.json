@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "20261120朴秀荣 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261120/18475_152d3a56/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-13-41"
+      }
+    }
+  ]
+}

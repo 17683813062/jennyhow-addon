@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_4596",
+    "type": "movie",
+    "name": "罪恶之城",
+    "poster": {
+      "type": "poster",
+      "url": "https://img.lzipic.com/upload/vod/20260811-1/9dcabf32eb6b029e3835e6077d0cc75e.webp"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img.lzipic.com/upload/vod/20260811-1/9dcabf32eb6b029e3835e6077d0cc75e.webp"
+    },
+    "description": "Yu-jeong，一个美丽而成功的女人，有着信任的天性，成为了Sun-hee的完美猎物，Sun-hee是一个自恋的反社会者，她吸引并陷入了一段虐待关系中。她绝望地想逃跑，于是向一位老朋友求助，而天生",
+    "releaseInfo": "2025",
+    "country": "韩国",
+    "genres": [
+      "韩国电影"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "玄宇成"
+      },
+      {
+        "role": "主演",
+        "name": "玄宇成, 韩彩英, 张义秀"
+      }
+    ]
+  }
+}

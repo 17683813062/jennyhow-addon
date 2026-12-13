@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4664",
+    "type": "series",
+    "name": "炙热的告别",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+    },
+    "description": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "最新韩剧"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "郑志贤"
+      },
+      {
+        "role": "主演",
+        "name": "姜勋, 赵贤哲, 金政振, 李伊潭, 崔玟熙, 尹可而"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4664_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+      },
+      {
+        "id": "jennyhow_4664_e5",
+        "title": "第06集",
+        "season": 1,
+        "episode": 6,
+        "overview": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+      },
+      {
+        "id": "jennyhow_4664_e6",
+        "title": "第07集",
+        "season": 1,
+        "episode": 7,
+        "overview": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+      },
+      {
+        "id": "jennyhow_4664_e7",
+        "title": "第08集",
+        "season": 1,
+        "episode": 8,
+        "overview": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+      },
+      {
+        "id": "jennyhow_4664_e8",
+        "title": "第09集",
+        "season": 1,
+        "episode": 9,
+        "overview": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+      },
+      {
+        "id": "jennyhow_4664_e9",
+        "title": "第10集",
+        "season": 1,
+        "episode": 10,
+        "overview": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
+      }
+    ]
+  }
+}

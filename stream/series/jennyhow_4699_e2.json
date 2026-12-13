@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第03集 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261212/19343_815cd236/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4699-2"
+      }
+    }
+  ]
+}

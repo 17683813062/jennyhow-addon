@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "罪恶之城 (2025) · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20260811/9381_8301d132/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

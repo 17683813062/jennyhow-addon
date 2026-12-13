@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_4077",
+    "type": "movie",
+    "name": "心脏",
+    "poster": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220403-1/ced7a27da9a0d849782470f3cfe84344.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220403-1/ced7a27da9a0d849782470f3cfe84344.jpg"
+    },
+    "description": "阒寂遥夐的旷野之上，云密布。一片赤红的心脏随风飘落，被路过于此的人捡起。这个人没有眼睛、鼻子和耳朵，只有一张硕大的嘴。附近的树",
+    "releaseInfo": "2011",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "艾瑞克·吴"
+      },
+      {
+        "role": "主演",
+        "name": "内详"
+      }
+    ]
+  }
+}
