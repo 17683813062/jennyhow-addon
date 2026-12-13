@@ -3,14 +3,8 @@
     "id": "jennyhow_4329",
     "type": "series",
     "name": "环环相扣的老故事2026",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg",
     "description": "那年花开月正圆免费",
     "releaseInfo": "2026",
     "country": "韩国",

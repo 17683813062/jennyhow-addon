@@ -3,14 +3,8 @@
     "id": "jennyhow_4664",
     "type": "series",
     "name": "炙热的告别",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg",
     "description": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
     "releaseInfo": "2026",
     "country": "韩国",

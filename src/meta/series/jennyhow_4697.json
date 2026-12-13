@@ -3,14 +3,8 @@
     "id": "jennyhow_4697",
     "type": "series",
     "name": "钢铁女人团3",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-27/202611271795772469.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-27/202611271795772469.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-27/202611271795772469.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-27/202611271795772469.jpg",
     "description": "新赛季将挑战短道速滑",
     "releaseInfo": "2026",
     "country": "韩国",

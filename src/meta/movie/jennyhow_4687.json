@@ -3,14 +3,8 @@
     "id": "jennyhow_4687",
     "type": "movie",
     "name": "失乐园2026",
-    "poster": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261125-1/be88747565d8b2ccd9f1366625ac2a08.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261125-1/be88747565d8b2ccd9f1366625ac2a08.webp"
-    },
+    "poster": "https://p.lzp261118.com/upload/vod/20261125-1/be88747565d8b2ccd9f1366625ac2a08.webp",
+    "background": "https://p.lzp261118.com/upload/vod/20261125-1/be88747565d8b2ccd9f1366625ac2a08.webp",
     "description": "影片讲述因九年前露营校车失踪事件失去孩子的母亲柳素英（金贤珠 饰），在九年后突然迎来已经长大的孩子归来，由此展开的神秘故事。故事涉及AI与虚拟现实元素：母亲曾利用AI程序“Child-13”在虚拟世",
     "releaseInfo": "2026",
     "country": "韩国",

@@ -369,8 +369,13 @@ function writeJson(file, obj) {
   fs.writeFileSync(file, JSON.stringify(obj, null, 2), 'utf8');
 }
 
+/**
+ * 海报地址。
+ * Stremio 协议的 meta.poster / background 规范形式就是「URL 字符串」，
+ * 用字符串能同时兼容官方客户端与自建壳子。
+ */
 function posterObj(url) {
-  return url ? { type: 'poster', url } : undefined;
+  return url || undefined;
 }
 
 function buildManifest(cats) {

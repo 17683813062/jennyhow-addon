@@ -3,14 +3,8 @@
     "id": "jennyhow_4702",
     "type": "series",
     "name": "RunTogether",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796355897.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796355897.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796355897.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796355897.jpg",
     "description": "韩国演艺圈知名至亲好友车太铉与张赫组成“车张组合”共同担任MC。这是一档结合“跑步”与“旅行”的公路真人秀，两位主持人将在韩国各地边走边跑，发掘当地的隐藏美食、景点与人文故事",
     "releaseInfo": "2026",
     "country": "韩国",

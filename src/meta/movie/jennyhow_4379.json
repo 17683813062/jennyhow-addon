@@ -3,14 +3,8 @@
     "id": "jennyhow_4379",
     "type": "movie",
     "name": "招魂APP",
-    "poster": {
-      "type": "poster",
-      "url": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927362008.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927362008.jpg"
-    },
+    "poster": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927362008.jpg",
+    "background": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927362008.jpg",
     "description": "When launched, ghost appears. Developed four young adults, be",
     "releaseInfo": "2025",
     "country": "韩国",

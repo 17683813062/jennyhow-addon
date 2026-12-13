@@ -3,14 +3,8 @@
     "id": "jennyhow_4640",
     "type": "series",
     "name": "大富翁世界旅行4",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg",
     "description": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
     "releaseInfo": "2026",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_4715",
     "type": "movie",
     "name": "终极面试2026",
-    "poster": {
-      "type": "poster",
-      "url": "https://p.lzp261211.com/upload/vod/20261213-1/de49821f9b74b584c2e65a692f9e1ad2.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://p.lzp261211.com/upload/vod/20261213-1/de49821f9b74b584c2e65a692f9e1ad2.webp"
-    },
+    "poster": "https://p.lzp261211.com/upload/vod/20261213-1/de49821f9b74b584c2e65a692f9e1ad2.webp",
+    "background": "https://p.lzp261211.com/upload/vod/20261213-1/de49821f9b74b584c2e65a692f9e1ad2.webp",
     "description": "讲述了六名应聘者进入一家全球IT公司参加最终面试，并被安排进行团队辩论以决出最终胜出者的心理悬疑故事",
     "releaseInfo": "2026",
     "country": "韩国",

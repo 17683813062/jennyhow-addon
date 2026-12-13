@@ -3,14 +3,8 @@
     "id": "jennyhow_376",
     "type": "series",
     "name": "爱情的温度",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg",
+    "background": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg",
     "description": "爱情的温度",
     "releaseInfo": "2017",
     "country": "韩国",

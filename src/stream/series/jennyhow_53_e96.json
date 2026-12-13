@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第97集 · 云播资源",
+      "url": "https://player.yzzyvip-35.com/20261115/20731_e06015c0/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-53-96"
+      }
+    }
+  ]
+}

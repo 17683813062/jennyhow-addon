@@ -3,14 +3,8 @@
     "id": "jennyhow_4570",
     "type": "series",
     "name": "爱情来了2026",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-07-26/202607261785035407.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-07-26/202607261785035407.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-07-26/202607261785035407.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-07-26/202607261785035407.jpg",
     "description": "8日，HaNi所属公司Subrame方面对OSEN表示：“HaNi正在考虑出演KBS2新周末剧《爱情来了》。”《爱情来了》是一部讲述了希望明天不是我的家人，虽然很想放弃，但作为家人的人们的故事的电视",
     "releaseInfo": "2026",
     "country": "韩国",

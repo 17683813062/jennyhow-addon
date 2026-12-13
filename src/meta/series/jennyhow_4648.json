@@ -3,14 +3,8 @@
     "id": "jennyhow_4648",
     "type": "series",
     "name": "你钱我花独自旅行第六季",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-01/202611011793493502.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-01/202611011793493502.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-01/202611011793493502.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-01/202611011793493502.jpg",
     "description": "20년 지기 찐친들의 살벌한 우정 여행!",
     "releaseInfo": "2026",
     "country": "韩国",

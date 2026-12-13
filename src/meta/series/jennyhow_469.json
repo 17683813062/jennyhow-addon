@@ -3,14 +3,8 @@
     "id": "jennyhow_469",
     "type": "series",
     "name": "再见星上人",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250531-1/3329e6d45b51e0577c84dddcc6fddbc8.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250531-1/3329e6d45b51e0577c84dddcc6fddbc8.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20250531-1/3329e6d45b51e0577c84dddcc6fddbc8.jpg",
+    "background": "https://viptulz.com/upload/vod/20250531-1/3329e6d45b51e0577c84dddcc6fddbc8.jpg",
     "description": "2050 年的首尔，宇航员兰英的终极目标是登陆火星，但她未能通过第四次火星探险计划的最终考验。音乐家杰伊将梦想埋葬在一家古董音响店里",
     "releaseInfo": "2025",
     "country": "韩国",

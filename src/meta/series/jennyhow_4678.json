@@ -3,14 +3,8 @@
     "id": "jennyhow_4678",
     "type": "series",
     "name": "好搭档2",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-20/202611201795188357.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-20/202611201795188357.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-20/202611201795188357.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-20/202611201795188357.jpg",
     "description": "一场离婚官司，两种办案哲学。经验老到的资深律师（张娜拉 饰）VS热血直率的律政新人（金惠奫 饰），当资深经验遇上全新观点，面对复杂的人性与情感，谁又能真正说服谁？",
     "releaseInfo": "2026",
     "country": "韩国",

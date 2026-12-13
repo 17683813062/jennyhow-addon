@@ -3,14 +3,8 @@
     "id": "jennyhow_4064",
     "type": "series",
     "name": "小企鹅宝露露",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg",
+    "background": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg",
     "description": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
     "releaseInfo": "2011",
     "country": "韩国",

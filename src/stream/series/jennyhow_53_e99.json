@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第100集 · 云播资源",
+      "url": "https://svip.yzzy33-play.vip/20261207/23850_bab2a450/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-53-99"
+      }
+    }
+  ]
+}

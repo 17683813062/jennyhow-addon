@@ -3,14 +3,8 @@
     "id": "jennyhow_1299",
     "type": "movie",
     "name": "首尔站",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2022-07-23/16585501205.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2022-07-23/16585501205.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2022-07-23/16585501205.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2022-07-23/16585501205.jpg",
     "description": "在日落后的首尔站，许，看着象是在吞食着另外一个。不一会儿，充满着疯子，Hae-sun，一个逃跑的少女，和逼她卖淫的男友分手。她",
     "releaseInfo": "2016",
     "country": "韩国",

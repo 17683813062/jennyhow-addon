@@ -3,14 +3,8 @@
     "id": "jennyhow_3933",
     "type": "series",
     "name": "奇妙萌可 第一季",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
-    },
+    "poster": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg",
+    "background": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg",
     "description": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
     "releaseInfo": "2020",
     "country": "韩国",

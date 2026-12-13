@@ -3,14 +3,8 @@
     "id": "jennyhow_4595",
     "type": "series",
     "name": "欲望的陷阱",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-11/202608111786409238.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-11/202608111786409238.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-11/202608111786409238.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-08-11/202608111786409238.jpg",
     "description": "本剧讲述被冤枉为杀人而失去生命的一名女性面对巨大的欲望，重新找回自己人生的复仇剧",
     "releaseInfo": "2026",
     "country": "韩国",

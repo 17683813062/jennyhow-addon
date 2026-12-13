@@ -3,14 +3,8 @@
     "id": "jennyhow_4649",
     "type": "movie",
     "name": "心跳声",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-02/202611021793603250.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-02/202611021793603250.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-02/202611021793603250.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-02/202611021793603250.jpg",
     "description": "讲述一个极其简单却直击心灵的故事：一个8岁的男孩（金建宇 饰）在上课期间，因为极度担心患有严重抑郁症的妈妈（全度妍 饰）独自在家会自杀，找借口离开教室，一路遭遇重重难关、急忙奔跑回家的过程",
     "releaseInfo": "2022",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_4685",
     "type": "movie",
     "name": "神之乐团：赞歌",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-24/202611241795482528.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-24/202611241795482528.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-24/202611241795482528.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-24/202611241795482528.jpg",
     "description": "《神之乐团》的续篇",
     "releaseInfo": "2026",
     "country": "韩国",

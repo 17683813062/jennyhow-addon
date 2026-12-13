@@ -3,14 +3,8 @@
     "id": "jennyhow_3932",
     "type": "series",
     "name": "奇妙萌可 第二季",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20220415-1/6a7d6b8815799db5be3fced208e409aa.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20220415-1/6a7d6b8815799db5be3fced208e409aa.jpg"
-    },
+    "poster": "https://img.lzzyimg.com/upload/vod/20220415-1/6a7d6b8815799db5be3fced208e409aa.jpg",
+    "background": "https://img.lzzyimg.com/upload/vod/20220415-1/6a7d6b8815799db5be3fced208e409aa.jpg",
     "description": "奇妙萌可 第二季",
     "releaseInfo": "2021",
     "country": "韩国",

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第01集 · 云播资源",
+      "url": "https://svip.high25-playback.com/20241215/14396_f67eb1a5/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-53-0"
+      }
+    }
+  ]
+}

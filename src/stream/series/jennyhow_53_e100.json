@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第101集 · 云播资源",
+      "url": "https://cdn.yzzy31-play.com/20261213/30446_f26b5ed6/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-53-100"
+      }
+    }
+  ]
+}

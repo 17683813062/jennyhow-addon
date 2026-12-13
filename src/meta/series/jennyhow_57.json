@@ -3,14 +3,8 @@
     "id": "jennyhow_57",
     "type": "series",
     "name": "认识的哥哥",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250727-1/73b5a2e1cb036d5d61b2e024b9b1a85e.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250727-1/73b5a2e1cb036d5d61b2e024b9b1a85e.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20250727-1/73b5a2e1cb036d5d61b2e024b9b1a85e.jpg",
+    "background": "https://viptulz.com/upload/vod/20250727-1/73b5a2e1cb036d5d61b2e024b9b1a85e.jpg",
     "description": "p; 《认识的哥哥》节目是根据主题不同，以存在于人生中，虽不是很重大，线观看高清免",
     "releaseInfo": "2015",
     "country": "韩国",

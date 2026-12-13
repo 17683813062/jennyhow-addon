@@ -3,14 +3,8 @@
     "id": "jennyhow_4591",
     "type": "movie",
     "name": "奇怪的零食店钱天堂",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzipic.com/upload/vod/20260807-1/54d7c7e10a909b3007151580ffc0492d.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzipic.com/upload/vod/20260807-1/54d7c7e10a909b3007151580ffc0492d.webp"
-    },
+    "poster": "https://img.lzipic.com/upload/vod/20260807-1/54d7c7e10a909b3007151580ffc0492d.webp",
+    "background": "https://img.lzipic.com/upload/vod/20260807-1/54d7c7e10a909b3007151580ffc0492d.webp",
     "description": "该剧讲述神秘的主人洪子卖能够实现人们愿望的神秘零食，以及人们来到那里展开一段魔法般的故事",
     "releaseInfo": "2026",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_4671",
     "type": "series",
     "name": "文武",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-14/202611141794667624.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-14/202611141794667624.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-14/202611141794667624.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-14/202611141794667624.jpg",
     "description": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧。张赫饰演渊盖苏文，作为高句丽末期的著名将军，和新罗唐朝联合进行了数次战",
     "releaseInfo": "2026",
     "country": "韩国",

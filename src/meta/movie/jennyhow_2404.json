@@ -3,14 +3,8 @@
     "id": "jennyhow_2404",
     "type": "movie",
     "name": "那个夏天：剧场版",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2023-07-23/202307231690103508.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2023-07-23/202307231690103508.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2023-07-23/202307231690103508.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2023-07-23/202307231690103508.jpg",
     "description": "拥有褐色眼睛的普通学生“李京夏天，爱情的“李京”和“秀伊”描绘着一起的",
     "releaseInfo": "2023",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_4657",
     "type": "movie",
     "name": "可能的爱",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793953717.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793953717.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793953717.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793953717.jpg",
     "description": "故事围绕两对处境迥异的夫妇展开：被解雇的工人浩硕与在口罩工厂谋生的妻子美玉，纪录片女导演艺智与她的丈夫尚宇。四人因一部关于失业工人的纪录片拍摄而相遇，在往来中直面阶层落差与生活之下的隐秘欲望。镜",
     "releaseInfo": "2026",
     "country": "韩国",

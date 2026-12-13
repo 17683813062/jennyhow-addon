@@ -3,14 +3,8 @@
     "id": "jennyhow_1962",
     "type": "series",
     "name": "帮我找房子吧",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20220707-1/c3711c4a38b1f27360f40197f3d17cf3.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20220707-1/c3711c4a38b1f27360f40197f3d17cf3.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20220707-1/c3711c4a38b1f27360f40197f3d17cf3.jpg",
+    "background": "https://viptulz.com/upload/vod/20220707-1/c3711c4a38b1f27360f40197f3d17cf3.jpg",
     "description": "帮我找房吧》是综艺史上首个房地产真人秀，节目中朴娜莱和金淑将作为队长带领福队、德队，展开激烈的找房竞争，为忙碌",
     "releaseInfo": "2019",
     "country": "韩国",

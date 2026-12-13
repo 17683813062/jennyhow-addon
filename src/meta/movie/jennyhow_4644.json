@@ -3,14 +3,8 @@
     "id": "jennyhow_4644",
     "type": "movie",
     "name": "异星大冒险",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzipic.com/upload/vod/20261026-1/182035a0a5b1d7593db779469c244913.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzipic.com/upload/vod/20261026-1/182035a0a5b1d7593db779469c244913.webp"
-    },
+    "poster": "https://img.lzipic.com/upload/vod/20261026-1/182035a0a5b1d7593db779469c244913.webp",
+    "background": "https://img.lzipic.com/upload/vod/20261026-1/182035a0a5b1d7593db779469c244913.webp",
     "description": "在宇宙中漂浮的宇宙飞船内，长得像魟鱼的外星人正向地球靠近。 他们是因为自己居住的行星环境越来越难生活，所以正在寻找新移居的行星， 在前往地球的途中，因宇宙飞船故障迫降，黑山岛坠入海。外星人被渔夫抓获",
     "releaseInfo": "2025",
     "country": "韩国",

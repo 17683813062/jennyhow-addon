@@ -3,14 +3,8 @@
     "id": "jennyhow_4680",
     "type": "series",
     "name": "乡村度假2",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg",
     "description": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
     "releaseInfo": "2026",
     "country": "韩国",
