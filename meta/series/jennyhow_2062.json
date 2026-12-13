@@ -3,14 +3,8 @@
     "id": "jennyhow_2062",
     "type": "series",
     "name": "环环相扣的老故事",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg",
+    "background": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg",
     "description": "环环相扣的老故事",
     "releaseInfo": "2021",
     "country": "韩国",

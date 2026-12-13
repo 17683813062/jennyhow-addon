@@ -3,14 +3,8 @@
     "id": "jennyhow_4681",
     "type": "series",
     "name": "文武2026",
-    "poster": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
-    },
+    "poster": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp",
+    "background": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp",
     "description": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
     "releaseInfo": "2026",
     "country": "韩国",

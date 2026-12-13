@@ -3,14 +3,8 @@
     "id": "jennyhow_2220",
     "type": "movie",
     "name": "故乡2022",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg"
-    },
+    "poster": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg",
+    "background": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg",
     "description": "性XX 。 9",
     "releaseInfo": "2022",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_4611",
     "type": "series",
     "name": "惠‘sCLUB",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg",
     "description": "惠‘sCLUB",
     "releaseInfo": "2024",
     "country": "韩国",

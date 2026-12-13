@@ -3,14 +3,8 @@
     "id": "jennyhow_4592",
     "type": "movie",
     "name": "网内人：无脸杀手",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzipic.com/upload/vod/20260807-1/73f90a0f91c4960562403534ff0ebffc.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzipic.com/upload/vod/20260807-1/73f90a0f91c4960562403534ff0ebffc.webp"
-    },
+    "poster": "https://img.lzipic.com/upload/vod/20260807-1/73f90a0f91c4960562403534ff0ebffc.webp",
+    "background": "https://img.lzipic.com/upload/vod/20260807-1/73f90a0f91c4960562403534ff0ebffc.webp",
     "description": "少女不堪网络上汹涌的匿名暴力，选择结束年轻的生命。悲愤的家属委托私家侦探追查真相，誓要找出躲在屏幕背后的始作俑者。随着调查深入，侦探发现这远不是一起普通的网络霸凌，一名潜藏在虚拟世界的“无脸杀手”正",
     "releaseInfo": "2025",
     "country": "韩国",

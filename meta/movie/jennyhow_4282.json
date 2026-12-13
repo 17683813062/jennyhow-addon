@@ -3,14 +3,8 @@
     "id": "jennyhow_4282",
     "type": "movie",
     "name": "渊之信",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2025-12-07/17651014571.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2025-12-07/17651014571.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2025-12-07/17651014571.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2025-12-07/17651014571.jpg",
     "description": "ri因幫助被欺凌的朋友而同被排擠，每天在孤獨與自我懷疑中拉扯。，卻發現过只是另一個牢籠。某天，-ri在書桌底發現",
     "releaseInfo": "2025",
     "country": "韩国",

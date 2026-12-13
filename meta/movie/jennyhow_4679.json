@@ -3,14 +3,8 @@
     "id": "jennyhow_4679",
     "type": "movie",
     "name": "驱魔俱乐部",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg",
     "description": "seal Palja Girls' High School been broken",
     "releaseInfo": "2026",
     "country": "韩国",

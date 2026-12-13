@@ -3,14 +3,8 @@
     "id": "jennyhow_2380",
     "type": "movie",
     "name": "猪猡之王2011",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2023-07-02/16882852981.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2023-07-02/16882852981.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2023-07-02/16882852981.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2023-07-02/16882852981.jpg",
     "description": "京名和钟硕是老同学，，一个是自由职业的作家。后相见，回忆起学生时代，有个名叫“狗”的学生团体，非常残忍，经常欺负另一",
     "releaseInfo": "2011",
     "country": "韩国",

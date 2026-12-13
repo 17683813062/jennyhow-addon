@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第99集 · 云播资源",
+      "url": "https://player.yzzy37-play.vip/20261129/5878_e0ae4561/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-53-98"
+      }
+    }
+  ]
+}

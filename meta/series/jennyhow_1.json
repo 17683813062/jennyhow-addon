@@ -3,14 +3,8 @@
     "id": "jennyhow_1",
     "type": "series",
     "name": "惊人的星期六",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg",
     "description": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
     "releaseInfo": "2018",
     "country": "韩国",

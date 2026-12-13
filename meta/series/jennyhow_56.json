@@ -3,14 +3,8 @@
     "id": "jennyhow_56",
     "type": "series",
     "name": "闲着干嘛呢？",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250727-1/2c43418d1b43157b0d0d1eaa53a0da98.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250727-1/2c43418d1b43157b0d0d1eaa53a0da98.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20250727-1/2c43418d1b43157b0d0d1eaa53a0da98.jpg",
+    "background": "https://viptulz.com/upload/vod/20250727-1/2c43418d1b43157b0d0d1eaa53a0da98.jpg",
     "description": "金泰浩PD和刘在锡一？》将于27日首播，节目将在过去《无限挑",
     "releaseInfo": "2019",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_2694",
     "type": "movie",
     "name": "柔美的细胞小将(电影版)",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg",
     "description": "讲述的是美幸福的全知细胞视角计划。 />",
     "releaseInfo": "2024",
     "country": "韩国",

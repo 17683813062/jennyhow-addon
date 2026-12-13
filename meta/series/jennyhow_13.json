@@ -3,14 +3,8 @@
     "id": "jennyhow_13",
     "type": "series",
     "name": "惠‘s CLUB",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg",
+    "background": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg",
     "description": "惠‘s CLUB",
     "releaseInfo": "2024",
     "country": "韩国",

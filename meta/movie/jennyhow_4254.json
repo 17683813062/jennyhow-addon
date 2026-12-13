@@ -3,14 +3,8 @@
     "id": "jennyhow_4254",
     "type": "movie",
     "name": "在国外",
-    "poster": {
-      "type": "poster",
-      "url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg"
-    },
+    "poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg",
+    "background": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg",
     "description": "boyfriend, barely speak English, embarks overseas trip with girlfrien",
     "releaseInfo": "2023",
     "country": "韩国",

@@ -3,14 +3,8 @@
     "id": "jennyhow_1975",
     "type": "series",
     "name": "看脸时代",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg",
     "description": "的两具身体之间切换",
     "releaseInfo": "2022",
     "country": "韩国",

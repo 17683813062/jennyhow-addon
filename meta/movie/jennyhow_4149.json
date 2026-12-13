@@ -3,14 +3,8 @@
     "id": "jennyhow_4149",
     "type": "movie",
     "name": "驱魔录",
-    "poster": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg"
-    },
+    "poster": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg",
+    "background": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg",
     "description": "battle with demons begins: faith strength save soul?",
     "releaseInfo": "2025",
     "country": "韩国",

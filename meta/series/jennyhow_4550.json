@@ -3,14 +3,8 @@
     "id": "jennyhow_4550",
     "type": "series",
     "name": "我独自盗墓",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-06-17/202606171781702412.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-06-17/202606171781702412.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-06-17/202606171781702412.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-06-17/202606171781702412.jpg",
     "description": "2025年，世界各处惊现古墓，获得墓中“宝物”之人便能获得先人的异能，全世界为获得宝物而疯狂。无往不利盗墓者徐浩钧，在一次任务中落入陷阱，不幸丧命。然而他带着前世的记忆，回到了一切开始的地方。虽",
     "releaseInfo": "2026",
     "country": "韩国",

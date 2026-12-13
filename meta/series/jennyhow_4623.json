@@ -3,14 +3,8 @@
     "id": "jennyhow_4623",
     "type": "series",
     "name": "妈妈发疯了",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-09-29/202609291790645596.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-09-29/202609291790645596.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-09-29/202609291790645596.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-09-29/202609291790645596.jpg",
     "description": "该剧讲述一生为家庭而活的妈妈，和一生只为自己而活的妈妈，以及两位妈妈如冤家般的子女纠缠在一起的家庭成长记",
     "releaseInfo": "2026",
     "country": "韩国",

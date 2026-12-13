@@ -3,14 +3,8 @@
     "id": "jennyhow_4656",
     "type": "movie",
     "name": "复活男",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793936395.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793936395.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793936395.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793936395.jpg",
     "description": "在面试中数度落选的求职者石焕（具教焕 饰），即使正处在人生最失意的时刻，身边仍有挚友英夏（姜其永 饰）的毒舌相劝，以及妹妹艺琳（金诗雅 饰）的始终支持。然而在某天夜里，石焕突然遭到神秘陌生人袭击",
     "releaseInfo": "2026",
     "country": "韩国",

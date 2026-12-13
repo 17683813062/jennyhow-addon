@@ -3,14 +3,8 @@
     "id": "jennyhow_4606",
     "type": "movie",
     "name": "夏天的照相机",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-25/202608251787663899.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-08-25/202608251787663899.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-25/202608251787663899.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-08-25/202608251787663899.jpg",
     "description": "“看到你，就能听见快门声。”喜欢和爸爸一起拍照的夏天在爸爸离世后放下了相机。某一天，夏天在学校操场上对足球部王牌延宇一见钟情，冥冥之中她再次拿起了爸爸的相机拍下了照片。夏天为了把照片送给延宇去冲",
     "releaseInfo": "2025",
     "country": "韩国",

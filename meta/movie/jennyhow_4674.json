@@ -3,14 +3,8 @@
     "id": "jennyhow_4674",
     "type": "movie",
     "name": "杀戮时刻2026",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-19/202611191795083664.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-19/202611191795083664.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-19/202611191795083664.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-19/202611191795083664.jpg",
     "description": "曾红极一时的“消磨时间”直播团队，因一场意外事故跌落谷底，全员沉寂。为抓住复出机会，团队闯入荒废多年的精神病院拍摄新内容，本想靠猎奇题材重回巅峰，却在医院里撞上了神秘的未知存在。密闭空间里追杀接",
     "releaseInfo": "2026",
     "country": "韩国",

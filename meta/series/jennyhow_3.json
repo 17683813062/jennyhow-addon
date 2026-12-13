@@ -3,14 +3,8 @@
     "id": "jennyhow_3",
     "type": "series",
     "name": "我独自生活",
-    "poster": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
-    },
+    "poster": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg",
+    "background": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg",
     "description": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
     "releaseInfo": "2013",
     "country": "韩国",

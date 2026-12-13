@@ -3,14 +3,8 @@
     "id": "jennyhow_4698",
     "type": "series",
     "name": "恋爱兄妹2",
-    "poster": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp"
-    },
+    "poster": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp",
+    "background": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp",
     "description": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
     "releaseInfo": "2026",
     "country": "韩国",

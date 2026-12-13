@@ -3,14 +3,8 @@
     "id": "jennyhow_4663",
     "type": "series",
     "name": "老板的露骨取向",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-11/202611111794409495.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-11/202611111794409495.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-11/202611111794409495.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-11/202611111794409495.jpg",
     "description": "改编自同名小说和漫画。拥有一切的财阀老大权度赫在寻找一张独立专辑里的'她'时，与独立乐队主唱李恩彩纠缠在了一起",
     "releaseInfo": "2026",
     "country": "韩国",

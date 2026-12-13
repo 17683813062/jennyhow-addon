@@ -3,14 +3,8 @@
     "id": "jennyhow_4703",
     "type": "series",
     "name": "Run Together",
-    "poster": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261204-1/5e210e82d7542398686482de0f438741.webp"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://p.lzp261118.com/upload/vod/20261204-1/5e210e82d7542398686482de0f438741.webp"
-    },
+    "poster": "https://p.lzp261118.com/upload/vod/20261204-1/5e210e82d7542398686482de0f438741.webp",
+    "background": "https://p.lzp261118.com/upload/vod/20261204-1/5e210e82d7542398686482de0f438741.webp",
     "description": "韩国演艺圈知名至亲好友车太铉与张赫组成“车张组合”共同担任MC。 &nb",
     "releaseInfo": "2026",
     "country": "韩国",

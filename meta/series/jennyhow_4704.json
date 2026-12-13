@@ -3,14 +3,8 @@
     "id": "jennyhow_4704",
     "type": "series",
     "name": "唯妆至上2",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg",
     "description": "唯妆至上2",
     "releaseInfo": "2026",
     "country": "韩国",

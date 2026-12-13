@@ -3,14 +3,8 @@
     "id": "jennyhow_4690",
     "type": "series",
     "name": "朝九晚六",
-    "poster": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-25/202611251795614616.jpg"
-    },
-    "background": {
-      "type": "poster",
-      "url": "https://pic3.yzzyimg.online/upload/vod/2026-11-25/202611251795614616.jpg"
-    },
+    "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-25/202611251795614616.jpg",
+    "background": "https://pic3.yzzyimg.online/upload/vod/2026-11-25/202611251795614616.jpg",
     "description": "讲述一名长久埋首于工作而忽略爱情的女人，在遇到一名温柔体贴的男人后开始学习如何去爱，彼此在职场与生活中共同成长的故事。该剧改编自2021年华语剧集《理智派生活》",
     "releaseInfo": "2026",
     "country": "韩国",
