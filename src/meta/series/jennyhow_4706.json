@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "jennyhow_4706",
+    "type": "series",
+    "name": "神之珠",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796484318.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796484318.jpg"
+    },
+    "description": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "最新韩剧"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "郑大允"
+      },
+      {
+        "role": "主演",
+        "name": "安普贤, 李星民, 尹筠相, 金秀贤, 河允庆"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4706_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796484318.jpg"
+      },
+      {
+        "id": "jennyhow_4706_e1",
+        "title": "第02集",
+        "season": 1,
+        "episode": 2,
+        "overview": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796484318.jpg"
+      },
+      {
+        "id": "jennyhow_4706_e2",
+        "title": "第03集",
+        "season": 1,
+        "episode": 3,
+        "overview": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796484318.jpg"
+      }
+    ]
+  }
+}

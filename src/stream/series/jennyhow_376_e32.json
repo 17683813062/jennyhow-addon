@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第39-40集 · 云播资源",
+      "url": "https://player.yzzy37-play.vip/20261211/7519_4493f535/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-376-32"
+      }
+    }
+  ]
+}

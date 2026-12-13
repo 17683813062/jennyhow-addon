@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "20220107期 · 云播资源",
+      "url": "https://yzzy.play-cdn17.com/20230812/15646_146afbbe/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-3-0"
+      }
+    }
+  ]
+}

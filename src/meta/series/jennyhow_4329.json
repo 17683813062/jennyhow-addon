@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4329",
+    "type": "series",
+    "name": "环环相扣的老故事2026",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+    },
+    "description": "那年花开月正圆免费",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "未知"
+      },
+      {
+        "role": "主演",
+        "name": "张铉诚, 张度妍, 张圣圭"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4329_e0",
+        "title": "20260101期",
+        "season": 1,
+        "episode": 1,
+        "overview": "那年花开月正圆免费",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+      },
+      {
+        "id": "jennyhow_4329_e41",
+        "title": "20261112期",
+        "season": 1,
+        "episode": 42,
+        "overview": "那年花开月正圆免费",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+      },
+      {
+        "id": "jennyhow_4329_e42",
+        "title": "20261119期",
+        "season": 1,
+        "episode": 43,
+        "overview": "那年花开月正圆免费",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+      },
+      {
+        "id": "jennyhow_4329_e43",
+        "title": "20261126期",
+        "season": 1,
+        "episode": 44,
+        "overview": "那年花开月正圆免费",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+      },
+      {
+        "id": "jennyhow_4329_e44",
+        "title": "20261203期",
+        "season": 1,
+        "episode": 45,
+        "overview": "那年花开月正圆免费",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+      },
+      {
+        "id": "jennyhow_4329_e45",
+        "title": "20261210期",
+        "season": 1,
+        "episode": 46,
+        "overview": "那年花开月正圆免费",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg"
+      }
+    ]
+  }
+}

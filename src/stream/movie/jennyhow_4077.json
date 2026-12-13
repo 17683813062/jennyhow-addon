@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "心脏 (2011) · 快播资源",
+      "url": "https://vip1.lz-cdn1.com/20220403/782_afccbb77/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

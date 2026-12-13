@@ -1,0 +1,29 @@
+════════════════════════════════════════════════════════════
+jennyhow.com → Stremio 静态插件数据生成
+分类: 1(最新韩剧) | 每分类页数: 3 | 并发: 3
+════════════════════════════════════════════════════════════
+
+[1/4] 抓取 3 个列表页...
+  ⏳ 1-3.html fetch failed → 2233ms 后重试 (1/4)
+  ⏳ 1.html fetch failed → 2202ms 后重试 (1/4)
+  ⏳ 1-2.html fetch failed → 1811ms 后重试 (1/4)
+  ⏳ 1-2.html fetch failed → 3020ms 后重试 (2/4)
+  ⏳ 1-3.html fetch failed → 3609ms 后重试 (2/4)
+  ⏳ 1.html fetch failed → 3263ms 后重试 (2/4)
+  ⏳ 1-2.html fetch failed → 6666ms 后重试 (3/4)
+  ⏳ 1-3.html fetch failed → 6084ms 后重试 (3/4)
+  ⏳ 1-2.html fetch failed → 12511ms 后重试 (4/4)
+  ⏳ 1-3.html fetch failed → 12721ms 后重试 (4/4)
+  ✗ 列表 1-2: fetch failed
+  ✗ 列表 1-3: fetch failed
+  ✓ 去重后 36 条条目（失败 2 个列表页）
+
+[2/4] 抓取 36 个详情页...
+  ⏳ 4681.html fetch failed → 1658ms 后重试 (1/4)
+  ⏳ 4638.html fetch failed → 1580ms 后重试 (1/4)
+  ⏳ 4678.html fetch failed → 2012ms 后重试 (1/4)
+  ⏳ 4638.html fetch failed → 3157ms 后重试 (2/4)
+  ⏳ 4714.html fetch failed → 1802ms 后重试 (1/4)
+  ⏳ 4678.html fetch failed → 3660ms 后重试 (2/4)
+  ⏳ 4714.html fetch failed → 3614ms 后重试 (2/4)
+  ⏳ 4638.html fetch failed → 6557ms 后重试 (3/4)

@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "那个夏天：剧场版 (2023) · 云播资源",
+      "url": "https://yzzy.play-cdn18.com/20230723/1439_7849834f/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

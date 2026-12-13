@@ -1,0 +1,77 @@
+name: 同步韩小圈影视插件数据
+
+# 每 3 小时增量同步一次：只抓新增作品 / 新增集数，已有数据直接复用。
+# 用户不需要任何服务器 —— 定时任务跑在 GitHub 的 Actions 上，产物是纯静态 JSON。
+on:
+  schedule:
+    # 每 3 小时的第 17 分钟（避开整点高峰）
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      per_cat:
+        description: '每个分类最多保留多少部作品'
+        default: '20'
+      tail_eps:
+        description: '每条线路解析结尾多少集（最新集）'
+        default: '5'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/**'
+      - '.github/workflows/**'
+
+permissions:
+  contents: write
+
+# 同一时间只跑一个同步任务
+concurrency:
+  group: jennyhow-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 增量同步（只抓新增内容）
+        run: |
+          node tools/sync.js \
+            --out src \
+            --cats 1,2,3,4 \
+            --pages 1 \
+            --per-cat ${{ github.event.inputs.per_cat || '20' }} \
+            --head-eps 1 \
+            --tail-eps ${{ github.event.inputs.tail_eps || '5' }} \
+            --interval 1400 \
+            --refresh-hours 2
+
+      - name: 生成资源图
+        run: node tools/make-assets.js
+
+      - name: 校验产物
+        run: node tools/verify.js src
+
+      - name: 提交数据
+        run: |
+          git config user.name  'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A src
+          if git diff --staged --quiet; then
+            echo '数据无变化，跳过提交'
+          else
+            git commit -m 'chore: 同步插件数据'
+            git push
+          fi
+
+      - name: 发布到 GitHub Pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/publish.js --repo ${{ github.repository }} --token "$GITHUB_TOKEN"

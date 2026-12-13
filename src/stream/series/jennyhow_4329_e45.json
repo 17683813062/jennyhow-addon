@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "20261210期 · 云播资源",
+      "url": "https://svip.yzzy33-play.vip/20261211/24006_e982e209/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4329-45"
+      }
+    }
+  ]
+}

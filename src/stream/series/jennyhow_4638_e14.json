@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第15集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261213/13400_f4323f7f/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4638-14"
+      }
+    }
+  ]
+}

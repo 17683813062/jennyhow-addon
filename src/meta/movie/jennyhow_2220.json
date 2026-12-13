@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_2220",
+    "type": "movie",
+    "name": "故乡2022",
+    "poster": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg"
+    },
+    "description": "性XX 。 9",
+    "releaseInfo": "2022",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "박재범"
+      },
+      {
+        "role": "主演",
+        "name": "姜吉宇, 金艺恩, 李龙女, 金瑞亨"
+      }
+    ]
+  }
+}

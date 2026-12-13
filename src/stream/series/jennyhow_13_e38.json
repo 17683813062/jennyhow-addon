@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "20260925蔡秀彬、金英光 · 快播资源",
+      "url": "https://v.cdnlz28.com/20260925/16205_e587afeb/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-13-38"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第24集 · 快播资源",
+      "url": "https://vip1.lz-cdn5.com/20220415/8020_3e8a598c/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-3932-23"
+      }
+    }
+  ]
+}

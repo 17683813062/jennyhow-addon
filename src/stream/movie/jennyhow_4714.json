@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "老板，禁止办公室恋爱 (2026) · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261212/13378_ceec6dca/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

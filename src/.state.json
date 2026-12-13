@@ -1,0 +1,5815 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T13:27:42.529Z",
+  "vids": {
+    "1": {
+      "vid": "1",
+      "type": "series",
+      "name": "惊人的星期六",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg",
+      "year": "2018",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "申东烨",
+        "李惠利",
+        "郑韩海",
+        "朴娜莱",
+        "金起范",
+        "文世允",
+        "禹智皓"
+      ],
+      "lines": [
+        {
+          "sid": 1,
+          "name": "云播资源",
+          "count": 250,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "20220101期"
+            },
+            {
+              "ep": 245,
+              "label": "20261114期"
+            },
+            {
+              "ep": 246,
+              "label": "20261121期"
+            },
+            {
+              "ep": 247,
+              "label": "20261128期"
+            },
+            {
+              "ep": 248,
+              "label": "20261205期"
+            },
+            {
+              "ep": 249,
+              "label": "20261212期"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy.play-cdn2.com/20220403/6349_bbfa4bd1/index.m3u8",
+            "245": "https://player.yzzyvip-35.com/20261115/20721_1cc1fab1/index.m3u8",
+            "246": "https://cdn.yzzy30-play.com/20261122/62128_cc54b5b7/index.m3u8",
+            "247": "https://cdn.yzzy31-play.com/20261129/29787_2661d3ec/index.m3u8",
+            "248": "https://cdn.yzzy31-play.com/20261206/30135_a00ba776/index.m3u8",
+            "249": "https://player.yzzyvip-35.com/20261213/22189_56f1b961/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 1,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "20220101期"
+          },
+          {
+            "ep": 245,
+            "label": "20261114期"
+          },
+          {
+            "ep": 246,
+            "label": "20261121期"
+          },
+          {
+            "ep": 247,
+            "label": "20261128期"
+          },
+          {
+            "ep": 248,
+            "label": "20261205期"
+          },
+          {
+            "ep": 249,
+            "label": "20261212期"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:57.917Z"
+    },
+    "3": {
+      "vid": "3",
+      "type": "series",
+      "name": "我独自生活",
+      "poster": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg",
+      "year": "2013",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+      "director": [
+        "李智善"
+      ],
+      "cast": [
+        "卢洪哲",
+        "Defconn",
+        "金泰元",
+        "金光奎",
+        "徐仁国",
+        "李成宰",
+        "安七炫",
+        "梁耀燮",
+        "滑川康男",
+        "金永健",
+        "李太坤",
+        "金烔完",
+        "黄致列"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 268,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "20220107期"
+            },
+            {
+              "ep": 263,
+              "label": "第673集"
+            },
+            {
+              "ep": 264,
+              "label": "第674集"
+            },
+            {
+              "ep": 265,
+              "label": "第675集"
+            },
+            {
+              "ep": 266,
+              "label": "第676集"
+            },
+            {
+              "ep": 267,
+              "label": "第677集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy.play-cdn17.com/20230812/15646_146afbbe/index.m3u8",
+            "263": "https://cdn.yzzy31-play.com/20261114/29003_7a1e01c1/index.m3u8",
+            "264": "https://cdn.yzzy30-play.com/20261121/62059_ccc626be/index.m3u8",
+            "265": "https://player.yzzy37-play.vip/20261128/5715_6e4243f5/index.m3u8",
+            "266": "https://svip.yzzy33-play.vip/20261205/23780_944c723d/index.m3u8",
+            "267": "https://cdn.yzzy32-play.com/20261212/53025_6b10bde7/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "20220107期"
+          },
+          {
+            "ep": 263,
+            "label": "第673集"
+          },
+          {
+            "ep": 264,
+            "label": "第674集"
+          },
+          {
+            "ep": 265,
+            "label": "第675集"
+          },
+          {
+            "ep": 266,
+            "label": "第676集"
+          },
+          {
+            "ep": 267,
+            "label": "第677集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:48.537Z"
+    },
+    "13": {
+      "vid": "13",
+      "type": "series",
+      "name": "惠‘s CLUB",
+      "poster": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg",
+      "year": "2024",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "",
+      "director": [
+        "内详"
+      ],
+      "cast": [
+        "李惠利"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 43,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "20250301珉豪"
+            },
+            {
+              "ep": 38,
+              "label": "20260925蔡秀彬、金英光"
+            },
+            {
+              "ep": 39,
+              "label": "20261016成韩彬"
+            },
+            {
+              "ep": 40,
+              "label": "20261114尹净汉"
+            },
+            {
+              "ep": 41,
+              "label": "20261120朴秀荣"
+            },
+            {
+              "ep": 42,
+              "label": "20261211徐恩秀、金宇彬"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz21.com/20250301/6380_e7e840f3/index.m3u8",
+            "38": "https://v.cdnlz28.com/20260925/16205_e587afeb/index.m3u8",
+            "39": "https://v.cdnlz28.com/20261016/17052_b3b81b76/index.m3u8",
+            "40": "https://v.cdnlz28.com/20261114/18206_e7d357ad/index.m3u8",
+            "41": "https://v.cdnlz28.com/20261120/18475_152d3a56/index.m3u8",
+            "42": "https://v.cdnlz28.com/20261211/19300_859ef9eb/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "20250301珉豪"
+          },
+          {
+            "ep": 38,
+            "label": "20260925蔡秀彬、金英光"
+          },
+          {
+            "ep": 39,
+            "label": "20261016成韩彬"
+          },
+          {
+            "ep": 40,
+            "label": "20261114尹净汉"
+          },
+          {
+            "ep": 41,
+            "label": "20261120朴秀荣"
+          },
+          {
+            "ep": 42,
+            "label": "20261211徐恩秀、金宇彬"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:02.644Z"
+    },
+    "56": {
+      "vid": "56",
+      "type": "series",
+      "name": "闲着干嘛呢？",
+      "poster": "https://viptulz.com/upload/vod/20250727-1/2c43418d1b43157b0d0d1eaa53a0da98.jpg",
+      "year": "2019",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "金泰浩PD和刘在锡一？》将于27日首播，节目将在过去《无限挑",
+      "director": [
+        "金泰浩"
+      ],
+      "cast": [
+        "刘在石",
+        "李孝利"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 211,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "E146.220723"
+            },
+            {
+              "ep": 206,
+              "label": "E352.261114"
+            },
+            {
+              "ep": 207,
+              "label": "E353.261121"
+            },
+            {
+              "ep": 208,
+              "label": "E354.261128"
+            },
+            {
+              "ep": 209,
+              "label": "E355.261205"
+            },
+            {
+              "ep": 210,
+              "label": "E356.261212"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip.lz-cdn12.com/20220724/795_77994cb0/index.m3u8",
+            "206": "https://v.cdnlz28.com/20261115/18242_7566a3bb/index.m3u8",
+            "207": "https://v.cdnlz28.com/20261122/18526_b7f90369/index.m3u8",
+            "208": "https://v.cdnlz28.com/20261129/18802_fb867872/index.m3u8",
+            "209": "https://v.cdnlz28.com/20261206/19074_e279a7c6/index.m3u8",
+            "210": "https://v.cdnlz28.com/20261213/19354_830578b8/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "E146.220723"
+          },
+          {
+            "ep": 206,
+            "label": "E352.261114"
+          },
+          {
+            "ep": 207,
+            "label": "E353.261121"
+          },
+          {
+            "ep": 208,
+            "label": "E354.261128"
+          },
+          {
+            "ep": 209,
+            "label": "E355.261205"
+          },
+          {
+            "ep": 210,
+            "label": "E356.261212"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:12.647Z"
+    },
+    "57": {
+      "vid": "57",
+      "type": "series",
+      "name": "认识的哥哥",
+      "poster": "https://viptulz.com/upload/vod/20250727-1/73b5a2e1cb036d5d61b2e024b9b1a85e.jpg",
+      "year": "2015",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "p; 《认识的哥哥》节目是根据主题不同，以存在于人生中，虽不是很重大，线观看高清免",
+      "director": [
+        "内详"
+      ],
+      "cast": [
+        "姜虎东",
+        "李寿根",
+        "金希澈",
+        "徐章勋",
+        "金永哲",
+        "金世晃",
+        "黄致列",
+        "闵京勋",
+        "李相旼",
+        "张圣圭"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 228,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "20220326期"
+            },
+            {
+              "ep": 223,
+              "label": "20261114期"
+            },
+            {
+              "ep": 224,
+              "label": "20261121期"
+            },
+            {
+              "ep": 225,
+              "label": "20261128期"
+            },
+            {
+              "ep": 226,
+              "label": "20261205期"
+            },
+            {
+              "ep": 227,
+              "label": "20261212期"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy.play-cdn2.com/20220401/5991_4c6972fe/index.m3u8",
+            "223": "https://svip.yzzy33-play.vip/20261115/22931_f1069383/index.m3u8",
+            "224": "https://cdn.yzzy30-play.com/20261122/62131_fe10286e/index.m3u8",
+            "225": "https://svip.yzzy33-play.vip/20261129/23520_cbc3f6f4/index.m3u8",
+            "226": "https://svip.yzzy33-play.vip/20261206/23816_6c239467/index.m3u8",
+            "227": "https://cdn.yzzy31-play.com/20261213/30433_2dbf95b5/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "20220326期"
+          },
+          {
+            "ep": 223,
+            "label": "20261114期"
+          },
+          {
+            "ep": 224,
+            "label": "20261121期"
+          },
+          {
+            "ep": 225,
+            "label": "20261128期"
+          },
+          {
+            "ep": 226,
+            "label": "20261205期"
+          },
+          {
+            "ep": 227,
+            "label": "20261212期"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:51.252Z"
+    },
+    "147": {
+      "vid": "147",
+      "type": "series",
+      "name": "闲着干嘛呢",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg",
+      "year": "2022",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+      "director": [
+        "金泰浩"
+      ],
+      "cast": [
+        "刘在锡",
+        "李孝利"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 225,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "20220402期"
+            },
+            {
+              "ep": 220,
+              "label": "20261114期"
+            },
+            {
+              "ep": 221,
+              "label": "20261121期"
+            },
+            {
+              "ep": 222,
+              "label": "20261128期"
+            },
+            {
+              "ep": 223,
+              "label": "20261205期"
+            },
+            {
+              "ep": 224,
+              "label": "20261212期"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy.play-cdn2.com/20220409/11508_6686561e/index.m3u8",
+            "220": "https://player.yzzy37-play.vip/20261115/3185_39ae2ed1/index.m3u8",
+            "221": "https://cdn.yzzy31-play.com/20261122/29436_12bf6e4e/index.m3u8",
+            "222": "https://player.yzzyvip-35.com/20261129/21527_fe22fd59/index.m3u8",
+            "223": "https://player.yzzy37-play.vip/20261206/6895_7bcd9157/index.m3u8",
+            "224": "https://svip.yzzy33-play.vip/20261213/24093_b8e69aa0/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "20220402期"
+          },
+          {
+            "ep": 220,
+            "label": "20261114期"
+          },
+          {
+            "ep": 221,
+            "label": "20261121期"
+          },
+          {
+            "ep": 222,
+            "label": "20261128期"
+          },
+          {
+            "ep": 223,
+            "label": "20261205期"
+          },
+          {
+            "ep": 224,
+            "label": "20261212期"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:18.973Z"
+    },
+    "376": {
+      "vid": "376",
+      "type": "series",
+      "name": "爱情的温度",
+      "poster": "https://viptulz.com/upload/vod/20250617-1/52fecdb36db1b9c6fef51a1f589a1211.jpg",
+      "year": "2017",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "",
+      "director": [
+        "南健"
+      ],
+      "cast": [
+        "徐玄振",
+        "梁世宗",
+        "金材昱",
+        "曹宝儿",
+        "沈熙燮",
+        "宋英奎",
+        "池一株",
+        "李初熙",
+        "李美淑",
+        "安内相",
+        "鲜于在德"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 33,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 28,
+              "label": "第31-32集"
+            },
+            {
+              "ep": 29,
+              "label": "第33-34集"
+            },
+            {
+              "ep": 30,
+              "label": "第35-36集"
+            },
+            {
+              "ep": 31,
+              "label": "第37-38集"
+            },
+            {
+              "ep": 32,
+              "label": "第39-40集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzyvip-35.com/20261211/22111_02e253a6/index.m3u8",
+            "28": "https://player.yzzy37-play.vip/20261211/7514_2c29d89c/index.m3u8",
+            "29": "https://player.yzzy37-play.vip/20261211/7516_bb836c01/index.m3u8",
+            "30": "https://player.yzzy37-play.vip/20261211/7517_a45a1d12/index.m3u8",
+            "31": "https://player.yzzy37-play.vip/20261211/7518_cf98f161/index.m3u8",
+            "32": "https://player.yzzy37-play.vip/20261211/7519_4493f535/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 28,
+            "label": "第31-32集"
+          },
+          {
+            "ep": 29,
+            "label": "第33-34集"
+          },
+          {
+            "ep": 30,
+            "label": "第35-36集"
+          },
+          {
+            "ep": 31,
+            "label": "第37-38集"
+          },
+          {
+            "ep": 32,
+            "label": "第39-40集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:15.070Z"
+    },
+    "469": {
+      "vid": "469",
+      "type": "series",
+      "name": "再见星上人",
+      "poster": "https://viptulz.com/upload/vod/20250531-1/3329e6d45b51e0577c84dddcc6fddbc8.jpg",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "2050 年的首尔，宇航员兰英的终极目标是登陆火星，但她未能通过第四次火星探险计划的最终考验。音乐家杰伊将梦想埋葬在一家古董音响店里",
+      "director": [
+        "韩知媛"
+      ],
+      "cast": [
+        "金泰梨",
+        "洪京"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 2,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD国语"
+            },
+            {
+              "ep": 1,
+              "label": "HD英语"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy21.playback-speed.com/20250530/43113_2c30dbce/index.m3u8",
+            "1": "https://yzzy21.playback-speed.com/20250530/43114_46289f54/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD国语"
+          },
+          {
+            "ep": 1,
+            "label": "HD英语"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:26:02.907Z"
+    },
+    "1299": {
+      "vid": "1299",
+      "type": "movie",
+      "name": "首尔站",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2022-07-23/16585501205.jpg",
+      "year": "2016",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "在日落后的首尔站，许，看着象是在吞食着另外一个。不一会儿，充满着疯子，Hae-sun，一个逃跑的少女，和逼她卖淫的男友分手。她",
+      "director": [
+        "延尚昊"
+      ],
+      "cast": [
+        "柳承龙",
+        "沈恩京",
+        "李准"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn1.com/20221027/17809_ab137c54/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:49.973Z"
+    },
+    "1872": {
+      "vid": "1872",
+      "type": "movie",
+      "name": "泰壹",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2022-11-13/16683318131.jpg",
+      "year": "2021",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "Chun Taeil assistant once bought bread hungry girls working factories; tailor",
+      "director": [
+        "Jun-Pyo",
+        "Hong"
+      ],
+      "cast": [
+        "张东润",
+        "Yeom Hye-ran",
+        "陈善圭",
+        "权海骁"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn7.com/20221202/12259_dc7decf2/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:52.587Z"
+    },
+    "1962": {
+      "vid": "1962",
+      "type": "series",
+      "name": "帮我找房子吧",
+      "poster": "https://viptulz.com/upload/vod/20220707-1/c3711c4a38b1f27360f40197f3d17cf3.jpg",
+      "year": "2019",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "帮我找房吧》是综艺史上首个房地产真人秀，节目中朴娜莱和金淑将作为队长带领福队、德队，展开激烈的找房竞争，为忙碌",
+      "director": [
+        "内详"
+      ],
+      "cast": [
+        "朴娜莱",
+        "金淑",
+        "李尚敏",
+        "卢洪哲",
+        "洪真庆",
+        "黄光熙"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 101,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "E193"
+            },
+            {
+              "ep": 96,
+              "label": "E372.261105"
+            },
+            {
+              "ep": 97,
+              "label": "E373.261112"
+            },
+            {
+              "ep": 98,
+              "label": "E374.261126"
+            },
+            {
+              "ep": 99,
+              "label": "E375.261203"
+            },
+            {
+              "ep": 100,
+              "label": "E376.261210"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip.lz-cdn12.com/20230424/7437_9aed79f4/index.m3u8",
+            "96": "https://v.cdnlz28.com/20261106/17893_054843c3/index.m3u8",
+            "97": "https://v.cdnlz28.com/20261113/18167_2ab1ff89/index.m3u8",
+            "98": "https://v.cdnlz28.com/20261127/18722_8e8239a4/index.m3u8",
+            "99": "https://v.cdnlz28.com/20261204/18998_e713a7b3/index.m3u8",
+            "100": "https://v.cdnlz28.com/20261211/19273_3c980456/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "E193"
+          },
+          {
+            "ep": 96,
+            "label": "E372.261105"
+          },
+          {
+            "ep": 97,
+            "label": "E373.261112"
+          },
+          {
+            "ep": 98,
+            "label": "E374.261126"
+          },
+          {
+            "ep": 99,
+            "label": "E375.261203"
+          },
+          {
+            "ep": 100,
+            "label": "E376.261210"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:49.061Z"
+    },
+    "1975": {
+      "vid": "1975",
+      "type": "series",
+      "name": "看脸时代",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2022-12-08/16704891341.jpg",
+      "year": "2022",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "的两具身体之间切换",
+      "director": [
+        "内详"
+      ],
+      "cast": [
+        "沈圭赫",
+        "韩信",
+        "柳承坤",
+        "黄长荣",
+        "Jae-heon Jeong",
+        "Seung-gone",
+        "Shim Kyu-hyuk",
+        "Doh-hyeong",
+        "Moon-young"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 8,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip.lz-cdn9.com/20221208/15896_e7844fa1/index.m3u8",
+            "3": "https://vip.lz-cdn9.com/20221208/15899_b615c5ca/index.m3u8",
+            "4": "https://vip.lz-cdn9.com/20221208/15900_7c397f6f/index.m3u8",
+            "5": "https://vip.lz-cdn9.com/20221208/15901_52c82e3b/index.m3u8",
+            "6": "https://vip.lz-cdn9.com/20221208/15902_fd938106/index.m3u8",
+            "7": "https://vip.lz-cdn9.com/20221208/15903_87606712/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:55.417Z"
+    },
+    "2062": {
+      "vid": "2062",
+      "type": "series",
+      "name": "环环相扣的老故事",
+      "poster": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg",
+      "year": "2021",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "",
+      "director": [
+        "内详"
+      ],
+      "cast": [
+        "张铉诚",
+        "张度妍",
+        "张圣圭"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 101,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "E32"
+            },
+            {
+              "ep": 96,
+              "label": "E247.261112"
+            },
+            {
+              "ep": 97,
+              "label": "E248.261119"
+            },
+            {
+              "ep": 98,
+              "label": "E249.261126"
+            },
+            {
+              "ep": 99,
+              "label": "E250.261203"
+            },
+            {
+              "ep": 100,
+              "label": "E251.261210"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip.lz-cdn11.com/20220617/8704_a17ab515/index.m3u8",
+            "96": "https://v.cdnlz28.com/20261113/18168_0c8f3bd4/index.m3u8",
+            "97": "https://v.cdnlz28.com/20261120/18440_843d0ff8/index.m3u8",
+            "98": "https://v.cdnlz28.com/20261127/18736_cb66fa12/index.m3u8",
+            "99": "https://v.cdnlz28.com/20261204/18999_c4c0b2ed/index.m3u8",
+            "100": "https://v.cdnlz28.com/20261211/19269_c998bdb7/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "E32"
+          },
+          {
+            "ep": 96,
+            "label": "E247.261112"
+          },
+          {
+            "ep": 97,
+            "label": "E248.261119"
+          },
+          {
+            "ep": 98,
+            "label": "E249.261126"
+          },
+          {
+            "ep": 99,
+            "label": "E250.261203"
+          },
+          {
+            "ep": 100,
+            "label": "E251.261210"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:42.107Z"
+    },
+    "2220": {
+      "vid": "2220",
+      "type": "movie",
+      "name": "故乡2022",
+      "poster": "https://img.lzzyimg.com/upload/vod/20231224-1/f785296778195fb37b2f7e255bd6af35.jpg",
+      "year": "2022",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "性XX 。 9",
+      "director": [
+        "박재범"
+      ],
+      "cast": [
+        "姜吉宇",
+        "金艺恩",
+        "李龙女",
+        "金瑞亨"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz4.com/20231220/26247_3a192bdf/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:26:16.541Z"
+    },
+    "2380": {
+      "vid": "2380",
+      "type": "movie",
+      "name": "猪猡之王2011",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2023-07-02/16882852981.jpg",
+      "year": "2011",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "京名和钟硕是老同学，，一个是自由职业的作家。后相见，回忆起学生时代，有个名叫“狗”的学生团体，非常残忍，经常欺负另一",
+      "director": [
+        "延尚昊"
+      ],
+      "cast": [
+        "梁益准",
+        "吴正世",
+        "金惠娜",
+        "朴熹本",
+        "金花雨",
+        "郑仁基"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy1.play-cdn16.com/20230702/11807_7092e791/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:26:13.610Z"
+    },
+    "2404": {
+      "vid": "2404",
+      "type": "movie",
+      "name": "那个夏天：剧场版",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2023-07-23/202307231690103508.jpg",
+      "year": "2023",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "拥有褐色眼睛的普通学生“李京夏天，爱情的“李京”和“秀伊”描绘着一起的",
+      "director": [
+        "한지원"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy.play-cdn18.com/20230723/1439_7849834f/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:26:10.933Z"
+    },
+    "2579": {
+      "vid": "2579",
+      "type": "movie",
+      "name": "宝露露剧场版：龙城堡大冒险",
+      "poster": "https://viptulz.com/upload/vod/20230625-1/7f07adc0d80dcfaf2d1ebeb441655694.jpg",
+      "year": "2022",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "Pororo friends back! This time, they present exciting adventures friendship Hammer",
+      "director": [
+        "강승훈 KANG Seunghun",
+        "윤제완"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn1.com/20230621/21134_83426129/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:26:08.663Z"
+    },
+    "2694": {
+      "vid": "2694",
+      "type": "movie",
+      "name": "柔美的细胞小将(电影版)",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg",
+      "year": "2024",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "讲述的是美幸福的全知细胞视角计划。 />",
+      "director": [
+        "金多喜"
+      ],
+      "cast": [
+        "A-yeong",
+        "Shin Beom-sik",
+        "安英美",
+        "文善映"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://yzzy21.playback-speed.com/20240721/37527_c1d06635/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:26:05.629Z"
+    },
+    "3494": {
+      "vid": "3494",
+      "type": "movie",
+      "name": "啪嗒啪嗒",
+      "poster": "https://img.lzzyimg.com/upload/vod/20220605-1/aa1741d52196353ed5fe7bf2afff8192.jpg",
+      "year": "2012",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "一条生活在海洋里的马鲛鱼被渔网捕捉，而后被困在了一家海鲜餐馆的水箱里。。跟水箱里其他来自渔场的鱼不同，悲",
+      "director": [
+        "李大喜"
+      ],
+      "cast": [
+        "金贤智",
+        "안영미",
+        "현경수",
+        "이호산",
+        "시영준"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip.lzcdn2.com/20220605/8549_fb838e14/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:47.419Z"
+    },
+    "3932": {
+      "vid": "3932",
+      "type": "series",
+      "name": "奇妙萌可 第二季",
+      "poster": "https://img.lzzyimg.com/upload/vod/20220415-1/6a7d6b8815799db5be3fced208e409aa.jpg",
+      "year": "2021",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "",
+      "director": [
+        "장성"
+      ],
+      "cast": [
+        "이지현",
+        "/",
+        "조경이",
+        "/",
+        "신용우",
+        "/",
+        "严相贤",
+        "/",
+        "장예나",
+        "/",
+        "이보희",
+        "/",
+        "김은아",
+        "/",
+        "김현욱",
+        "/",
+        "김명준"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 26,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 21,
+              "label": "第22集"
+            },
+            {
+              "ep": 22,
+              "label": "第23集"
+            },
+            {
+              "ep": 23,
+              "label": "第24集"
+            },
+            {
+              "ep": 24,
+              "label": "第25集"
+            },
+            {
+              "ep": 25,
+              "label": "第26集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn5.com/20220415/7991_ef507808/index.m3u8",
+            "21": "https://vip1.lz-cdn5.com/20220415/8016_8e343408/index.m3u8",
+            "22": "https://vip1.lz-cdn5.com/20220415/8018_9aafdb0d/index.m3u8",
+            "23": "https://vip1.lz-cdn5.com/20220415/8020_3e8a598c/index.m3u8",
+            "24": "https://vip1.lz-cdn5.com/20220415/8024_75664f18/index.m3u8",
+            "25": "https://vip1.lz-cdn5.com/20220415/8019_3acb29d8/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 21,
+            "label": "第22集"
+          },
+          {
+            "ep": 22,
+            "label": "第23集"
+          },
+          {
+            "ep": 23,
+            "label": "第24集"
+          },
+          {
+            "ep": 24,
+            "label": "第25集"
+          },
+          {
+            "ep": 25,
+            "label": "第26集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:39.996Z"
+    },
+    "3933": {
+      "vid": "3933",
+      "type": "series",
+      "name": "奇妙萌可 第一季",
+      "poster": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg",
+      "year": "2020",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+      "director": [
+        "장성"
+      ],
+      "cast": [
+        "이지현",
+        "/",
+        "조경이",
+        "/",
+        "신용우",
+        "/",
+        "严相贤",
+        "/",
+        "장예나",
+        "/",
+        "이보희",
+        "/",
+        "김은아",
+        "/",
+        "김현욱",
+        "/",
+        "김명준"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 26,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 21,
+              "label": "第22集"
+            },
+            {
+              "ep": 22,
+              "label": "第23集"
+            },
+            {
+              "ep": 23,
+              "label": "第24集"
+            },
+            {
+              "ep": 24,
+              "label": "第25集"
+            },
+            {
+              "ep": 25,
+              "label": "第26集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn5.com/20220415/7963_07413ccc/index.m3u8",
+            "21": "https://vip1.lz-cdn5.com/20220415/7988_1f83c13f/index.m3u8",
+            "22": "https://vip1.lz-cdn5.com/20220415/7989_251d1584/index.m3u8",
+            "23": "https://vip1.lz-cdn5.com/20220415/7987_1dd96b34/index.m3u8",
+            "24": "https://vip1.lz-cdn5.com/20220415/7992_11e19c2d/index.m3u8",
+            "25": "https://vip1.lz-cdn5.com/20220415/7990_c7cb317b/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 21,
+            "label": "第22集"
+          },
+          {
+            "ep": 22,
+            "label": "第23集"
+          },
+          {
+            "ep": 23,
+            "label": "第24集"
+          },
+          {
+            "ep": 24,
+            "label": "第25集"
+          },
+          {
+            "ep": 25,
+            "label": "第26集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:32.822Z"
+    },
+    "4064": {
+      "vid": "4064",
+      "type": "series",
+      "name": "小企鹅宝露露",
+      "poster": "https://viptulz.com/upload/vod/20220407-1/d9ff8ae271d4796997415c6c53496df7.jpg",
+      "year": "2011",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "主要是描述在一座被冰雪覆盖又与世隔绝的森林，。这里不但没有刺骨的寒风，却还有着最最温暖的阳光呢！故事的主角，企鹅POR",
+      "director": [
+        "CONIX EntertainmentCo"
+      ],
+      "cast": [
+        "宝露露",
+        "无露比",
+        "无可龙",
+        "艾迪",
+        "波比"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 31,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 26,
+              "label": "第27集"
+            },
+            {
+              "ep": 27,
+              "label": "第28集"
+            },
+            {
+              "ep": 28,
+              "label": "第29集"
+            },
+            {
+              "ep": 29,
+              "label": "第30集"
+            },
+            {
+              "ep": 30,
+              "label": "第31集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip.lz-cdn4.com/20220404/3448_dd3fbe4a/index.m3u8",
+            "26": "https://vip.lz-cdn4.com/20220404/3472_27011ba3/index.m3u8",
+            "27": "https://vip.lz-cdn4.com/20220404/3474_17fa9191/index.m3u8",
+            "28": "https://vip.lz-cdn4.com/20220404/3473_c5bcdcac/index.m3u8",
+            "29": "https://vip.lz-cdn4.com/20220404/3475_139a34ce/index.m3u8",
+            "30": "https://vip.lz-cdn4.com/20220404/3483_c78a8528/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 26,
+            "label": "第27集"
+          },
+          {
+            "ep": 27,
+            "label": "第28集"
+          },
+          {
+            "ep": 28,
+            "label": "第29集"
+          },
+          {
+            "ep": 29,
+            "label": "第30集"
+          },
+          {
+            "ep": 30,
+            "label": "第31集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:25.755Z"
+    },
+    "4077": {
+      "vid": "4077",
+      "type": "movie",
+      "name": "心脏",
+      "poster": "https://img.lzzyimg.com/upload/vod/20220403-1/ced7a27da9a0d849782470f3cfe84344.jpg",
+      "year": "2011",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "阒寂遥夐的旷野之上，云密布。一片赤红的心脏随风飘落，被路过于此的人捡起。这个人没有眼睛、鼻子和耳朵，只有一张硕大的嘴。附近的树",
+      "director": [
+        "艾瑞克·吴"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "DVD高清"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn1.com/20220403/782_afccbb77/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "DVD高清"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:23.236Z"
+    },
+    "4138": {
+      "vid": "4138",
+      "type": "movie",
+      "name": "攀岩",
+      "poster": "https://img.lzzyimg.com/upload/vod/20220320-1/f5606dbc916098234b5635029a57a4b4.jpg",
+      "year": "2021",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "rofessional climber Sehyeon finds about pregnancy befor",
+      "director": [
+        "Hye-Mi"
+      ],
+      "cast": [
+        "Min-ji",
+        "Song-i Park",
+        "Ji-won",
+        "Ju-Gwang Park"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://vip1.lz-cdn1.com/20220317/143_ec56f06f/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:20.693Z"
+    },
+    "4149": {
+      "vid": "4149",
+      "type": "movie",
+      "name": "驱魔录",
+      "poster": "https://viptulz.com/upload/vod/20251011-1/ffc780a011757eda06191c65c155d625.jpg",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "battle with demons begins: faith strength save soul?",
+      "director": [
+        "Dong-Chul"
+      ],
+      "cast": [
+        "남도형",
+        "최한",
+        "정유정",
+        "김연우"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn27.com/20251010/1750_73196f71/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:17.310Z"
+    },
+    "4254": {
+      "vid": "4254",
+      "type": "movie",
+      "name": "在国外",
+      "poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911329287.jpg",
+      "year": "2023",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "boyfriend, barely speak English, embarks overseas trip with girlfrien",
+      "director": [
+        "乔瓦尼·付牟"
+      ],
+      "cast": [
+        "张成范",
+        "Youngjoo",
+        "克里斯·卡尔森",
+        "托尼·登曼",
+        "Alan Johnson",
+        "Rylee Kuberra",
+        "Arden Michalec"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzy37-play.vip/20261030/1581_88a19961/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:31.609Z"
+    },
+    "4282": {
+      "vid": "4282",
+      "type": "movie",
+      "name": "渊之信",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2025-12-07/17651014571.jpg",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "ri因幫助被欺凌的朋友而同被排擠，每天在孤獨與自我懷疑中拉扯。，卻發現过只是另一個牢籠。某天，-ri在書桌底發現",
+      "director": [
+        "金永焕"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn31.com/20251207/563_523b39b7/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:14.547Z"
+    },
+    "4329": {
+      "vid": "4329",
+      "type": "series",
+      "name": "环环相扣的老故事2026",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-01-02/202601021767329974.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "那年花开月正圆免费",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "张铉诚",
+        "张度妍",
+        "张圣圭"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 46,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "20260101期"
+            },
+            {
+              "ep": 41,
+              "label": "20261112期"
+            },
+            {
+              "ep": 42,
+              "label": "20261119期"
+            },
+            {
+              "ep": 43,
+              "label": "20261126期"
+            },
+            {
+              "ep": 44,
+              "label": "20261203期"
+            },
+            {
+              "ep": 45,
+              "label": "20261210期"
+            }
+          ],
+          "m3u8": {
+            "0": "https://svip.yzzy33-play.vip/20260102/2951_02180771/index.m3u8",
+            "41": "https://player.yzzyvip-35.com/20261113/20409_806c0bf6/index.m3u8",
+            "42": "https://cdn.yzzy30-play.com/20261120/61994_563b742a/index.m3u8",
+            "43": "https://cdn.yzzy31-play.com/20261127/29673_0c945a8e/index.m3u8",
+            "44": "https://svip.yzzy33-play.vip/20261204/23720_28306299/index.m3u8",
+            "45": "https://svip.yzzy33-play.vip/20261211/24006_e982e209/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "20260101期"
+          },
+          {
+            "ep": 41,
+            "label": "20261112期"
+          },
+          {
+            "ep": 42,
+            "label": "20261119期"
+          },
+          {
+            "ep": 43,
+            "label": "20261126期"
+          },
+          {
+            "ep": 44,
+            "label": "20261203期"
+          },
+          {
+            "ep": 45,
+            "label": "20261210期"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:27:17.858Z"
+    },
+    "4379": {
+      "vid": "4379",
+      "type": "movie",
+      "name": "招魂APP",
+      "poster": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927362008.jpg",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "When launched, ghost appears. Developed four young adults, be",
+      "director": [
+        "Horror"
+      ],
+      "cast": [
+        "Young-jae",
+        "Ju-a",
+        "Park Seo-ji"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261213/13392_4827a3b2/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:55.886Z"
+    },
+    "4547": {
+      "vid": "4547",
+      "type": "series",
+      "name": "家庭关系证明书",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-07-07/202607071783398105.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "本剧讲述的是从出生瞬间开始就被打上家庭崩溃烙印的一个孩子和面对冷酷的偏见和命运，重新找回自己人生的女性故事",
+      "director": [
+        "金美淑"
+      ],
+      "cast": [
+        "朴世荣",
+        "韩高恩",
+        "林志恩",
+        "成伊言",
+        "朴率拉",
+        "徐道永",
+        "全胜彬"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 98,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 93,
+              "label": "第94集"
+            },
+            {
+              "ep": 94,
+              "label": "第95集"
+            },
+            {
+              "ep": 95,
+              "label": "第96集"
+            },
+            {
+              "ep": 96,
+              "label": "第97集"
+            },
+            {
+              "ep": 97,
+              "label": "第98集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn27.com/20260708/12878_5e50afb3/index.m3u8",
+            "93": "https://v.lfthirtytwo.com/20261209/13212_13654820/index.m3u8",
+            "94": "https://v.lfthirtytwo.com/20261209/13214_4b70bfb2/index.m3u8",
+            "95": "https://v.lfthirtytwo.com/20261210/13293_ab901396/index.m3u8",
+            "96": "https://v.lfthirtytwo.com/20261210/13294_ef7464c1/index.m3u8",
+            "97": "https://v.lfthirtytwo.com/20261212/13373_3f2f2022/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 93,
+            "label": "第94集"
+          },
+          {
+            "ep": 94,
+            "label": "第95集"
+          },
+          {
+            "ep": 95,
+            "label": "第96集"
+          },
+          {
+            "ep": 96,
+            "label": "第97集"
+          },
+          {
+            "ep": 97,
+            "label": "第98集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:53.806Z"
+    },
+    "4550": {
+      "vid": "4550",
+      "type": "series",
+      "name": "我独自盗墓",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-06-17/202606171781702412.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "2025年，世界各处惊现古墓，获得墓中“宝物”之人便能获得先人的异能，全世界为获得宝物而疯狂。无往不利盗墓者徐浩钧，在一次任务中落入陷阱，不幸丧命。然而他带着前世的记忆，回到了一切开始的地方。虽",
+      "director": [
+        "우승욱"
+      ],
+      "cast": [
+        "细谷佳正",
+        "早见沙织",
+        "入野自由",
+        "诹访部顺一"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 8,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy31-play.com/20260709/22637_ec14fe5b/index.m3u8",
+            "3": "https://cdn.yzzy31-play.com/20260730/23039_2563f41f/index.m3u8",
+            "4": "https://player.yzzyvip-35.com/20260806/12815_a48de938/index.m3u8",
+            "5": "https://player.yzzyvip-35.com/20260813/13519_4843444b/index.m3u8",
+            "6": "https://cdn.vvvip-plays33.cc/20260820/17715_03f49b05/index.m3u8",
+            "7": "https://player.yzzyvip-35.com/20260827/14890_10c91cbe/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:00.414Z"
+    },
+    "4568": {
+      "vid": "4568",
+      "type": "series",
+      "name": "我独自盗墓动漫",
+      "poster": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2930386108.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "2025年，世界各处惊现古墓，获得墓中“宝物”之人便能获得先人的异能，全世界为获得宝物而疯狂。无往不利盗墓者徐浩钧，在一次任务中落入陷阱，不幸丧命。然而他带着前世的记忆，回到了一切开始的地方。虽然失",
+      "director": [
+        "우승욱"
+      ],
+      "cast": [
+        "细谷佳正",
+        "早见沙织",
+        "入野自由",
+        "诹访部顺一"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 8,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn31.com/20260617/7372_15d7c5ac/index.m3u8",
+            "3": "https://v.lzcdn31.com/20260730/9106_6c6c9cb0/index.m3u8",
+            "4": "https://v.lzcdn31.com/20260806/9420_a5bfee6d/index.m3u8",
+            "5": "https://v.lzcdn31.com/20260813/9741_ccc93ef5/index.m3u8",
+            "6": "https://v.lzcdn31.com/20260820/10097_811b9626/index.m3u8",
+            "7": "https://v.lzcdn31.com/20260827/10558_253339a3/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:25:07.830Z"
+    },
+    "4570": {
+      "vid": "4570",
+      "type": "series",
+      "name": "爱情来了2026",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-07-26/202607261785035407.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "8日，HaNi所属公司Subrame方面对OSEN表示：“HaNi正在考虑出演KBS2新周末剧《爱情来了》。”《爱情来了》是一部讲述了希望明天不是我的家人，虽然很想放弃，但作为家人的人们的故事的电视",
+      "director": [
+        "洪硕九"
+      ],
+      "cast": [
+        "安喜延"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 38,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 33,
+              "label": "第34集"
+            },
+            {
+              "ep": 34,
+              "label": "第35集"
+            },
+            {
+              "ep": 35,
+              "label": "第36集"
+            },
+            {
+              "ep": 36,
+              "label": "第37集"
+            },
+            {
+              "ep": 37,
+              "label": "第38集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20260726/8981_ad319e9b/index.m3u8",
+            "33": "https://v.lfthirtytwo.com/20261129/12675_b53e4566/index.m3u8",
+            "34": "https://v.lfthirtytwo.com/20261130/12687_9e70c5ca/index.m3u8",
+            "35": "https://v.lfthirtytwo.com/20261206/13088_3842ab47/index.m3u8",
+            "36": "https://v.lfthirtytwo.com/20261207/13162_3f692f48/index.m3u8",
+            "37": "https://v.lfthirtytwo.com/20261213/13408_9c9d9194/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 33,
+            "label": "第34集"
+          },
+          {
+            "ep": 34,
+            "label": "第35集"
+          },
+          {
+            "ep": 35,
+            "label": "第36集"
+          },
+          {
+            "ep": 36,
+            "label": "第37集"
+          },
+          {
+            "ep": 37,
+            "label": "第38集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:19:48.770Z"
+    },
+    "4591": {
+      "vid": "4591",
+      "type": "movie",
+      "name": "奇怪的零食店钱天堂",
+      "poster": "https://img.lzipic.com/upload/vod/20260807-1/54d7c7e10a909b3007151580ffc0492d.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "该剧讲述神秘的主人洪子卖能够实现人们愿望的神秘零食，以及人们来到那里展开一段魔法般的故事",
+      "director": [
+        "朴奉燮"
+      ],
+      "cast": [
+        "罗美兰",
+        "李来"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzyvip-35.com/20260807/12970_b1d3a8fb/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:45.629Z"
+    },
+    "4592": {
+      "vid": "4592",
+      "type": "movie",
+      "name": "网内人：无脸杀手",
+      "poster": "https://img.lzipic.com/upload/vod/20260807-1/73f90a0f91c4960562403534ff0ebffc.webp",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "少女不堪网络上汹涌的匿名暴力，选择结束年轻的生命。悲愤的家属委托私家侦探追查真相，誓要找出躲在屏幕背后的始作俑者。随着调查深入，侦探发现这远不是一起普通的网络霸凌，一名潜藏在虚拟世界的“无脸杀手”正",
+      "director": [
+        "申东晔"
+      ],
+      "cast": [
+        "金旻奎",
+        "姜瑞夏"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy31-play.com/20260807/23399_3e2309f1/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:48.030Z"
+    },
+    "4595": {
+      "vid": "4595",
+      "type": "series",
+      "name": "欲望的陷阱",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-11/202608111786409238.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "本剧讲述被冤枉为杀人而失去生命的一名女性面对巨大的欲望，重新找回自己人生的复仇剧",
+      "director": [
+        "李待暻",
+        "郑光洙"
+      ],
+      "cast": [
+        "张瑞希",
+        "田惠媛",
+        "薛正焕",
+        "周清晨",
+        "尹海英",
+        "刘泰雄",
+        "张世铉",
+        "孙星允",
+        "徐权顺",
+        "崔载元"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 77,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 72,
+              "label": "第73集"
+            },
+            {
+              "ep": 73,
+              "label": "第74集"
+            },
+            {
+              "ep": 74,
+              "label": "第75集"
+            },
+            {
+              "ep": 75,
+              "label": "第76集"
+            },
+            {
+              "ep": 76,
+              "label": "第77集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://svip.yzzy33-play.vip/20260811/16997_a49ffb16/index.m3u8",
+            "72": "https://cdn.yzzy30-play.com/20261208/62699_16c7a7d7/index.m3u8",
+            "73": "https://cdn.yzzy31-play.com/20261209/30243_630571ee/index.m3u8",
+            "74": "https://player.yzzyvip-35.com/20261210/22044_7fc7b797/index.m3u8",
+            "75": "https://cdn.yzzy30-play.com/20261211/62817_cc825f9b/index.m3u8",
+            "76": "https://player.yzzy37-play.vip/20261212/7567_90ef635b/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 72,
+            "label": "第73集"
+          },
+          {
+            "ep": 73,
+            "label": "第74集"
+          },
+          {
+            "ep": 74,
+            "label": "第75集"
+          },
+          {
+            "ep": 75,
+            "label": "第76集"
+          },
+          {
+            "ep": 76,
+            "label": "第77集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:00.989Z"
+    },
+    "4596": {
+      "vid": "4596",
+      "type": "movie",
+      "name": "罪恶之城",
+      "poster": "https://img.lzipic.com/upload/vod/20260811-1/9dcabf32eb6b029e3835e6077d0cc75e.webp",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "Yu-jeong，一个美丽而成功的女人，有着信任的天性，成为了Sun-hee的完美猎物，Sun-hee是一个自恋的反社会者，她吸引并陷入了一段虐待关系中。她绝望地想逃跑，于是向一位老朋友求助，而天生",
+      "director": [
+        "玄宇成"
+      ],
+      "cast": [
+        "玄宇成",
+        "韩彩英",
+        "张义秀"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20260811/9381_8301d132/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:43.321Z"
+    },
+    "4597": {
+      "vid": "4597",
+      "type": "series",
+      "name": "欲望的陷阱2026",
+      "poster": "https://img.lzipic.com/upload/vod/20260811-1/6025b865ac08bc805f08fe263dddb106.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "本剧讲述被冤枉为杀人而失去生命的一名女性面对巨大的欲望，重新找回自己人生的复仇剧",
+      "director": [
+        "李待暻",
+        "郑光洙"
+      ],
+      "cast": [
+        "张瑞希",
+        "田惠媛",
+        "薛正焕",
+        "周清晨",
+        "尹海英",
+        "刘泰雄",
+        "张世铉",
+        "孙星允",
+        "徐权顺",
+        "崔载元"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 77,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 72,
+              "label": "第73集"
+            },
+            {
+              "ep": 73,
+              "label": "第74集"
+            },
+            {
+              "ep": 74,
+              "label": "第75集"
+            },
+            {
+              "ep": 75,
+              "label": "第76集"
+            },
+            {
+              "ep": 76,
+              "label": "第77集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20260811/9389_9ecbba09/index.m3u8",
+            "72": "https://v.lfthirtytwo.com/20261208/13199_41715bbc/index.m3u8",
+            "73": "https://v.lfthirtytwo.com/20261209/13225_05fd292f/index.m3u8",
+            "74": "https://v.lfthirtytwo.com/20261210/13280_d2c18a6a/index.m3u8",
+            "75": "https://v.lfthirtytwo.com/20261211/13329_a0f0dcdf/index.m3u8",
+            "76": "https://v.lfthirtytwo.com/20261212/13355_5dc970c6/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 72,
+            "label": "第73集"
+          },
+          {
+            "ep": 73,
+            "label": "第74集"
+          },
+          {
+            "ep": 74,
+            "label": "第75集"
+          },
+          {
+            "ep": 75,
+            "label": "第76集"
+          },
+          {
+            "ep": 76,
+            "label": "第77集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:35.637Z"
+    },
+    "4606": {
+      "vid": "4606",
+      "type": "movie",
+      "name": "夏天的照相机",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-25/202608251787663899.jpg",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "“看到你，就能听见快门声。”喜欢和爸爸一起拍照的夏天在爸爸离世后放下了相机。某一天，夏天在学校操场上对足球部王牌延宇一见钟情，冥冥之中她再次拿起了爸爸的相机拍下了照片。夏天为了把照片送给延宇去冲",
+      "director": [
+        "Divine",
+        "Sung"
+      ],
+      "cast": [
+        "金诗雅",
+        "KWAK Mingkyu",
+        "Gaeun",
+        "Eunsol"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20260827/9820_a3799a2b/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:39.603Z"
+    },
+    "4608": {
+      "vid": "4608",
+      "type": "series",
+      "name": "同居一室的助教",
+      "poster": "https://img.lzipic.com/upload/vod/20260828-1/c4dc849e1a06d2a0de065afc883603f3.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国动漫",
+      "description": "复学到2年级的禹润遇到了拥有奇妙魅力的行政室助教陈亨，勐地告白后，在一居室开始同居！同居一周的那天，禹润浓浓的接吻让我对身体接触产生了与众不同的幻想，希望大家耐心等待。那个幻想到底是什么！？他们能克",
+      "director": [
+        "Zitter"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn31.com/20260828/10619_65b48a5c/index.m3u8",
+            "1": "https://v.lzcdn31.com/20260828/10617_65aaf8a5/index.m3u8",
+            "2": "https://v.lzcdn31.com/20260828/10618_8fbd6f7d/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:56.436Z"
+    },
+    "4611": {
+      "vid": "4611",
+      "type": "series",
+      "name": "惠‘sCLUB",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-28/202608281787909632.jpg",
+      "year": "2024",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "李惠利"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 41,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "曹政奭「中字」"
+            },
+            {
+              "ep": 36,
+              "label": "20260925期"
+            },
+            {
+              "ep": 37,
+              "label": "20261016期"
+            },
+            {
+              "ep": 38,
+              "label": "20261113期"
+            },
+            {
+              "ep": 39,
+              "label": "20261120期"
+            },
+            {
+              "ep": 40,
+              "label": "20261211期"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzyvip-35.com/20260828/15087_3dba880b/index.m3u8",
+            "36": "https://cdn.yzzy31-play.com/20260925/26676_efdbf45b/index.m3u8",
+            "37": "https://cdn.yzzy30-play.com/20261016/60503_8449e61b/index.m3u8",
+            "38": "https://svip.yzzy33-play.vip/20261114/22900_a28194c6/index.m3u8",
+            "39": "https://cdn.yzzy31-play.com/20261120/29356_32f8bee7/index.m3u8",
+            "40": "https://cdn.yzzy30-play.com/20261211/62841_d3dfddfd/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "曹政奭「中字」"
+          },
+          {
+            "ep": 36,
+            "label": "20260925期"
+          },
+          {
+            "ep": 37,
+            "label": "20261016期"
+          },
+          {
+            "ep": 38,
+            "label": "20261113期"
+          },
+          {
+            "ep": 39,
+            "label": "20261120期"
+          },
+          {
+            "ep": 40,
+            "label": "20261211期"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:16.673Z"
+    },
+    "4612": {
+      "vid": "4612",
+      "type": "series",
+      "name": "任何事都为你做-秘书镇2",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-08-29/202608291787978299.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "从单纯的收发到“高品质贴身护理”的升级！超越了以往单纯的经纪人角色。负责明星最隐秘和私人领域的“真正的秘书”来了！不仅是公共日程，还和经纪人一起进行了不忍心的个人日程。将展现明星最自然的魅力和内",
+      "director": [
+        "金正旭"
+      ],
+      "cast": [
+        "李瑞镇",
+        "金光奎"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 14,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 9,
+              "label": "第10集"
+            },
+            {
+              "ep": 10,
+              "label": "第11集"
+            },
+            {
+              "ep": 11,
+              "label": "第12集"
+            },
+            {
+              "ep": 12,
+              "label": "第13集"
+            },
+            {
+              "ep": 13,
+              "label": "第14集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy31-play.com/20260829/24866_fc524d94/index.m3u8",
+            "9": "https://player.yzzy37-play.vip/20261107/2166_32e05616/index.m3u8",
+            "10": "https://cdn.yzzy30-play.com/20261121/62062_aceb3eac/index.m3u8",
+            "11": "https://player.yzzy37-play.vip/20261128/5716_fd4771e8/index.m3u8",
+            "12": "https://player.yzzy37-play.vip/20261205/6863_53edebc5/index.m3u8",
+            "13": "https://cdn.yzzy30-play.com/20261212/62863_eac9c0b4/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 9,
+            "label": "第10集"
+          },
+          {
+            "ep": 10,
+            "label": "第11集"
+          },
+          {
+            "ep": 11,
+            "label": "第12集"
+          },
+          {
+            "ep": 12,
+            "label": "第13集"
+          },
+          {
+            "ep": 13,
+            "label": "第14集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:55.547Z"
+    },
+    "4613": {
+      "vid": "4613",
+      "type": "series",
+      "name": "任何事都为你做 - 秘书镇2",
+      "poster": "https://img.lzipic.com/upload/vod/20260829-1/b25f5b4a5fa267e4b284c16db34c874e.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "从单纯的收发到“高品质贴身护理”的升级！ 超越了以往单纯的经纪人角色。 负责明星最隐秘和私人领域的“真正的秘书”来了！ 不仅是公共日程，还和经纪人一起进行了不忍心的个人日程。 将展现",
+      "director": [
+        "金正旭"
+      ],
+      "cast": [
+        "李瑞镇",
+        "金光奎"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 14,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 9,
+              "label": "第10集"
+            },
+            {
+              "ep": 10,
+              "label": "第11集"
+            },
+            {
+              "ep": 11,
+              "label": "第12集"
+            },
+            {
+              "ep": 12,
+              "label": "第13集"
+            },
+            {
+              "ep": 13,
+              "label": "第14集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz28.com/20260829/15016_ced92f88/index.m3u8",
+            "9": "https://v.cdnlz28.com/20261107/17932_78c5cc41/index.m3u8",
+            "10": "https://v.cdnlz28.com/20261121/18499_9de3d539/index.m3u8",
+            "11": "https://v.cdnlz28.com/20261128/18780_203cd12f/index.m3u8",
+            "12": "https://v.cdnlz28.com/20261205/19049_bd34201b/index.m3u8",
+            "13": "https://v.cdnlz28.com/20261212/19336_c3e7adc0/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 9,
+            "label": "第10集"
+          },
+          {
+            "ep": 10,
+            "label": "第11集"
+          },
+          {
+            "ep": 11,
+            "label": "第12集"
+          },
+          {
+            "ep": 12,
+            "label": "第13集"
+          },
+          {
+            "ep": 13,
+            "label": "第14集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:41.628Z"
+    },
+    "4623": {
+      "vid": "4623",
+      "type": "series",
+      "name": "妈妈发疯了",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-09-29/202609291790645596.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "该剧讲述一生为家庭而活的妈妈，和一生只为自己而活的妈妈，以及两位妈妈如冤家般的子女纠缠在一起的家庭成长记",
+      "director": [
+        "成俊海"
+      ],
+      "cast": [
+        "郑敏儿",
+        "金亨奎",
+        "金姬贞",
+        "姜京宪"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 54,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 49,
+              "label": "第50集"
+            },
+            {
+              "ep": 50,
+              "label": "第51集"
+            },
+            {
+              "ep": 51,
+              "label": "第52集"
+            },
+            {
+              "ep": 52,
+              "label": "第53集"
+            },
+            {
+              "ep": 53,
+              "label": "第54集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20260929/11038_524159b7/index.m3u8",
+            "49": "https://v.lfthirtytwo.com/20261208/13198_872a0d3d/index.m3u8",
+            "50": "https://v.lfthirtytwo.com/20261209/13224_413ebc14/index.m3u8",
+            "51": "https://v.lfthirtytwo.com/20261210/13281_1eb455c8/index.m3u8",
+            "52": "https://v.lfthirtytwo.com/20261211/13328_fc222a9e/index.m3u8",
+            "53": "https://v.lfthirtytwo.com/20261212/13354_6114225b/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 49,
+            "label": "第50集"
+          },
+          {
+            "ep": 50,
+            "label": "第51集"
+          },
+          {
+            "ep": 51,
+            "label": "第52集"
+          },
+          {
+            "ep": 52,
+            "label": "第53集"
+          },
+          {
+            "ep": 53,
+            "label": "第54集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:28.856Z"
+    },
+    "4635": {
+      "vid": "4635",
+      "type": "movie",
+      "name": "实习生2026",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-10-23/202610231792743693.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "拥有37年职场经验的退休人士基浩（崔岷植 饰），决定进入年轻工作狂CEO善雨（韩韶禧 饰）的新创公司担任实习生，而这家公司仅成立3年便已成为时尚产业的一匹黑马，充满化学反应的上班路从今天开始。影",
+      "director": [
+        "金度英"
+      ],
+      "cast": [
+        "崔岷植",
+        "韩素希",
+        "金准韩",
+        "柳慧英",
+        "金琴顺",
+        "朴艺妮",
+        "金曜汉",
+        "任晟均",
+        "尹相贞"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn27.com/20261026/20226_40ce12e9/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:36.698Z"
+    },
+    "4638": {
+      "vid": "4638",
+      "type": "series",
+      "name": "不着边际的你",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-10-24/202610241792856007.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "郑容和剧中饰演韩流大明星严太丰一角，脸是脸，演技是演技，非常谦虚，他与相信自己是电视剧女主的一个女人相遇后，面临着被揭短的危机。此剧讲述了有着致命瑕疵的爱情剧匠人男演员和相信自己是电视剧女主的奇",
+      "director": [
+        "Seung-hoon-X (이승훈)",
+        "尹钟浩"
+      ],
+      "cast": [
+        "郑容和",
+        "洪承希",
+        "李伊庚"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 15,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 10,
+              "label": "第11集"
+            },
+            {
+              "ep": 11,
+              "label": "第12集"
+            },
+            {
+              "ep": 12,
+              "label": "第13集"
+            },
+            {
+              "ep": 13,
+              "label": "第14集"
+            },
+            {
+              "ep": 14,
+              "label": "第15集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn27.com/20261025/20156_04d60df2/index.m3u8",
+            "10": "https://v.lfthirtytwo.com/20261129/12650_444ce77d/index.m3u8",
+            "11": "https://v.lfthirtytwo.com/20261130/12682_fbfc38a1/index.m3u8",
+            "12": "https://v.lfthirtytwo.com/20261206/13051_7f6270a2/index.m3u8",
+            "13": "https://v.lfthirtytwo.com/20261207/13130_50bef350/index.m3u8",
+            "14": "https://v.lfthirtytwo.com/20261213/13400_f4323f7f/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 10,
+            "label": "第11集"
+          },
+          {
+            "ep": 11,
+            "label": "第12集"
+          },
+          {
+            "ep": 12,
+            "label": "第13集"
+          },
+          {
+            "ep": 13,
+            "label": "第14集"
+          },
+          {
+            "ep": 14,
+            "label": "第15集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:15.193Z"
+    },
+    "4640": {
+      "vid": "4640",
+      "type": "series",
+      "name": "大富翁世界旅行4",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "Pani Bottle",
+        "郭俊彬",
+        "李沅知",
+        "卢洪哲",
+        "李准"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 8,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz28.com/20261018/17118_18415a6b/index.m3u8",
+            "3": "https://v.cdnlz28.com/20261115/18240_026c1c6d/index.m3u8",
+            "4": "https://v.cdnlz28.com/20261121/18521_fc7877cc/index.m3u8",
+            "5": "https://v.cdnlz28.com/20261128/18797_9a63ad4c/index.m3u8",
+            "6": "https://v.cdnlz28.com/20261205/19063_3c1d5131/index.m3u8",
+            "7": "https://v.cdnlz28.com/20261213/19368_daf4cdc5/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:05.655Z"
+    },
+    "4644": {
+      "vid": "4644",
+      "type": "movie",
+      "name": "异星大冒险",
+      "poster": "https://img.lzipic.com/upload/vod/20261026-1/182035a0a5b1d7593db779469c244913.webp",
+      "year": "2025",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "在宇宙中漂浮的宇宙飞船内，长得像魟鱼的外星人正向地球靠近。 他们是因为自己居住的行星环境越来越难生活，所以正在寻找新移居的行星， 在前往地球的途中，因宇宙飞船故障迫降，黑山岛坠入海。外星人被渔夫抓获",
+      "director": [
+        "李洙成"
+      ],
+      "cast": [
+        "吴承姬",
+        "金守美",
+        "李善均"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzy37-play.vip/20261026/1380_ea8fcd92/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:34.109Z"
+    },
+    "4648": {
+      "vid": "4648",
+      "type": "series",
+      "name": "你钱我花独自旅行第六季",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-01/202611011793493502.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "20년 지기 찐친들의 살벌한 우정 여행!",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "金俊浩",
+        "张东民",
+        "刘世允",
+        "金大熙",
+        "洪仁圭",
+        "钱锟",
+        "刘扬扬"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 7,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy30-play.com/20261101/61080_0f25fb40/index.m3u8",
+            "2": "https://player.yzzy37-play.vip/20261115/3184_3eb414bf/index.m3u8",
+            "3": "https://cdn.yzzy30-play.com/20261122/62108_df50c778/index.m3u8",
+            "4": "https://player.yzzyvip-35.com/20261129/21526_4ab20988/index.m3u8",
+            "5": "https://svip.yzzy33-play.vip/20261206/23806_5b6f6f2d/index.m3u8",
+            "6": "https://player.yzzy37-play.vip/20261213/7634_77bb14f6/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:26.038Z"
+    },
+    "4649": {
+      "vid": "4649",
+      "type": "movie",
+      "name": "心跳声",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-02/202611021793603250.jpg",
+      "year": "2022",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "讲述一个极其简单却直击心灵的故事：一个8岁的男孩（金建宇 饰）在上课期间，因为极度担心患有严重抑郁症的妈妈（全度妍 饰）独自在家会自杀，找借口离开教室，一路遭遇重重难关、急忙奔跑回家的过程",
+      "director": [
+        "李沧东"
+      ],
+      "cast": [
+        "金建宇",
+        "全度妍",
+        "薛景求"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.vvvip-plays33.cc/20261102/22084_c93f6bc0/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:28.339Z"
+    },
+    "4651": {
+      "vid": "4651",
+      "type": "movie",
+      "name": "酒神小姐",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-03/202611031793680356.jpg",
+      "year": "2016",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "老妓患淋病求医，遇上医生被菲律宾情妇刺伤，他们的私生子逃避警察追捕，她看着可怜，便把他带回家中。卖身不忘慈爱，布施自有尊严。随着镜头逐渐揭开其生活帷幔，观众也进入了南韩社会中、老年人的情色国度",
+      "director": [
+        "李在容"
+      ],
+      "cast": [
+        "尹汝贞",
+        "全茂松",
+        "尹启相"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy32-play.com/20261103/52782_08108e1f/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:25.688Z"
+    },
+    "4656": {
+      "vid": "4656",
+      "type": "movie",
+      "name": "复活男",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793936395.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "在面试中数度落选的求职者石焕（具教焕 饰），即使正处在人生最失意的时刻，身边仍有挚友英夏（姜其永 饰）的毒舌相劝，以及妹妹艺琳（金诗雅 饰）的始终支持。然而在某天夜里，石焕突然遭到神秘陌生人袭击",
+      "director": [
+        "白宗烈"
+      ],
+      "cast": [
+        "具教焕",
+        "申承浩",
+        "姜其永",
+        "金诗雅"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lzcdn27.com/20261106/21583_e588866a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:22.739Z"
+    },
+    "4657": {
+      "vid": "4657",
+      "type": "movie",
+      "name": "可能的爱",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-06/202611061793953717.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "故事围绕两对处境迥异的夫妇展开：被解雇的工人浩硕与在口罩工厂谋生的妻子美玉，纪录片女导演艺智与她的丈夫尚宇。四人因一部关于失业工人的纪录片拍摄而相遇，在往来中直面阶层落差与生活之下的隐秘欲望。镜",
+      "director": [
+        "李沧东"
+      ],
+      "cast": [
+        "全度妍",
+        "薛景求",
+        "赵寅成",
+        "赵汝贞",
+        "曺柔理"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261107/11551_1bec4ea8/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:19.882Z"
+    },
+    "4663": {
+      "vid": "4663",
+      "type": "series",
+      "name": "老板的露骨取向",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-11/202611111794409495.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "改编自同名小说和漫画。拥有一切的财阀老大权度赫在寻找一张独立专辑里的'她'时，与独立乐队主唱李恩彩纠缠在了一起",
+      "director": [
+        "姜率"
+      ],
+      "cast": [
+        "成勋",
+        "吴世英",
+        "李正信",
+        "朴政学",
+        "金在仁",
+        "吴丞芽"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 10,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            },
+            {
+              "ep": 8,
+              "label": "第09集"
+            },
+            {
+              "ep": 9,
+              "label": "第10集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261112/11767_e0d3fc0f/index.m3u8",
+            "5": "https://v.lfthirtytwo.com/20261127/12553_275ee1f7/index.m3u8",
+            "6": "https://v.lfthirtytwo.com/20261203/12850_0836c87b/index.m3u8",
+            "7": "https://v.lfthirtytwo.com/20261204/12946_eb18c650/index.m3u8",
+            "8": "https://v.lfthirtytwo.com/20261210/13272_5e829853/index.m3u8",
+            "9": "https://v.lfthirtytwo.com/20261211/13311_549c4def/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          },
+          {
+            "ep": 8,
+            "label": "第09集"
+          },
+          {
+            "ep": 9,
+            "label": "第10集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:40.368Z"
+    },
+    "4664": {
+      "vid": "4664",
+      "type": "series",
+      "name": "炙热的告别",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-12/202611121794449264.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "翻拍自2021年日本剧集《短剧开始啦》。讲述了朝着梦想奔跑的无名笑星三人帮和一个人生崩溃的女人相遇后再次站起来寻找梦想的人情喜剧",
+      "director": [
+        "郑志贤"
+      ],
+      "cast": [
+        "姜勋",
+        "赵贤哲",
+        "金政振",
+        "李伊潭",
+        "崔玟熙",
+        "尹可而"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 10,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            },
+            {
+              "ep": 8,
+              "label": "第09集"
+            },
+            {
+              "ep": 9,
+              "label": "第10集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy30-play.com/20261112/61550_76f0c4ec/index.m3u8",
+            "5": "https://cdn.yzzy31-play.com/20261127/29649_150c1a63/index.m3u8",
+            "6": "https://player.yzzy37-play.vip/20261203/6774_3946bb00/index.m3u8",
+            "7": "https://player.yzzy37-play.vip/20261204/6803_a6292668/index.m3u8",
+            "8": "https://svip.yzzy33-play.vip/20261210/23970_9d826202/index.m3u8",
+            "9": "https://cdn.yzzy31-play.com/20261211/30346_a7f3d45a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          },
+          {
+            "ep": 8,
+            "label": "第09集"
+          },
+          {
+            "ep": 9,
+            "label": "第10集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:22.166Z"
+    },
+    "4666": {
+      "vid": "4666",
+      "type": "movie",
+      "name": "老千：别西卜之歌",
+      "poster": "https://p.lztutu.com/upload/vod/20261113-1/7f3e293c3ce71a61d296c073400b2ad4.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "本以为通过扑克牌生意拥有一切的张泰英（卞约汉 饰）和抢走他所有东西的好友朴泰英（卢在元 饰）在巨额来往的全球赌博中再次相遇的犯罪电影",
+      "director": [
+        "崔国熙"
+      ],
+      "cast": [
+        "卞约汉",
+        "卢在元",
+        "林世美",
+        "三吉彩花"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261113/11849_ee310ddb/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:17.559Z"
+    },
+    "4670": {
+      "vid": "4670",
+      "type": "series",
+      "name": "交换生活的我们",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-14/202611141794620473.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "在遇到对方之前，如果我们先生活在他的空间里，我们能更快地接近他吗？两个不认识也不知道名字的人交换彼此的空间生活了3天。用他用过的东西，睡在对方的床上，发现自己喜欢的东西和生活习惯，先认识还没见过",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy30-play.com/20261114/61632_b99dfd58/index.m3u8",
+            "1": "https://cdn.yzzy30-play.com/20261114/61633_6357ee83/index.m3u8",
+            "2": "https://cdn.yzzy30-play.com/20261114/61634_f18dbc0a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:13.177Z"
+    },
+    "4671": {
+      "vid": "4671",
+      "type": "series",
+      "name": "文武",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-14/202611141794667624.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧。张赫饰演渊盖苏文，作为高句丽末期的著名将军，和新罗唐朝联合进行了数次战",
+      "director": [
+        "金英祖"
+      ],
+      "cast": [
+        "李贤旭",
+        "张赫",
+        "金康宇",
+        "朴成雄",
+        "郑雄仁",
+        "赵成夏",
+        "吴承勋",
+        "梁玄敏",
+        "白成铉",
+        "崔秀琳",
+        "林湖",
+        "金道贤",
+        "李智勋"
+      ],
+      "lines": [
+        {
+          "sid": 1,
+          "name": "云播资源",
+          "count": 9,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            },
+            {
+              "ep": 8,
+              "label": "第09集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://svip.yzzy33-play.vip/20261114/22923_94944b20/index.m3u8",
+            "4": "https://player.yzzyvip-35.com/20261128/21422_02f83d35/index.m3u8",
+            "5": "https://cdn.yzzy30-play.com/20261129/62353_5546f345/index.m3u8",
+            "6": "https://cdn.yzzy30-play.com/20261205/62615_0d1afd58/index.m3u8",
+            "7": "https://cdn.yzzy31-play.com/20261212/30406_af4d3ce5/index.m3u8",
+            "8": "https://cdn.yzzy30-play.com/20261212/62873_5247fbfc/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 1,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          },
+          {
+            "ep": 8,
+            "label": "第09集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:46.842Z"
+    },
+    "4674": {
+      "vid": "4674",
+      "type": "movie",
+      "name": "杀戮时刻2026",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-19/202611191795083664.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "曾红极一时的“消磨时间”直播团队，因一场意外事故跌落谷底，全员沉寂。为抓住复出机会，团队闯入荒废多年的精神病院拍摄新内容，本想靠猎奇题材重回巅峰，却在医院里撞上了神秘的未知存在。密闭空间里追杀接",
+      "director": [
+        "장준엽",
+        "JANG",
+        "Jun-yeop"
+      ],
+      "cast": [
+        "南润寿",
+        "柳惠英",
+        "李圭贤",
+        "裴明真",
+        "金太勋"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzyvip-35.com/20261119/20888_873e84c5/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:09.972Z"
+    },
+    "4678": {
+      "vid": "4678",
+      "type": "series",
+      "name": "好搭档2",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-20/202611201795188357.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "一场离婚官司，两种办案哲学。经验老到的资深律师（张娜拉 饰）VS热血直率的律政新人（金惠奫 饰），当资深经验遇上全新观点，面对复杂的人性与情感，谁又能真正说服谁？",
+      "director": [
+        "徐闵静"
+      ],
+      "cast": [
+        "张娜拉",
+        "金惠奫",
+        "朴海镇",
+        "表志勋"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 8,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261121/12292_993867de/index.m3u8",
+            "3": "https://v.lfthirtytwo.com/20261129/12649_a606ab18/index.m3u8",
+            "4": "https://v.lfthirtytwo.com/20261205/13030_8a1616ea/index.m3u8",
+            "5": "https://v.lfthirtytwo.com/20261206/13047_7c9a841a/index.m3u8",
+            "6": "https://v.lfthirtytwo.com/20261212/13360_7dc2a37e/index.m3u8",
+            "7": "https://v.lfthirtytwo.com/20261213/13397_2b2adeeb/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:07.454Z"
+    },
+    "4679": {
+      "vid": "4679",
+      "type": "movie",
+      "name": "驱魔俱乐部",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795240276.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "seal Palja Girls' High School been broken",
+      "director": [
+        "정주"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy31-play.com/20261121/29411_c0da4373/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:07.285Z"
+    },
+    "4680": {
+      "vid": "4680",
+      "type": "series",
+      "name": "乡村度假2",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-21/202611211795257839.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "第二季将前往忠清南道保宁市进行拍摄，预计今年播出",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "刘在锡",
+        "李栋旭",
+        "南昶熙",
+        "李相二"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 4,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz28.com/20261121/18517_609fa00e/index.m3u8",
+            "1": "https://v.cdnlz28.com/20261128/18790_d887c95a/index.m3u8",
+            "2": "https://v.cdnlz28.com/20261205/19060_391e2b9f/index.m3u8",
+            "3": "https://v.cdnlz28.com/20261212/19342_8d3a3bd8/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:37.655Z"
+    },
+    "4681": {
+      "vid": "4681",
+      "type": "series",
+      "name": "文武2026",
+      "poster": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+      "director": [
+        "金英祖"
+      ],
+      "cast": [
+        "李贤旭",
+        "张赫",
+        "金康宇",
+        "朴成雄",
+        "郑雄仁",
+        "赵成夏",
+        "吴承勋",
+        "梁玄敏",
+        "白成铉",
+        "崔秀琳",
+        "林湖",
+        "金道贤",
+        "李智勋"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 9,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            },
+            {
+              "ep": 8,
+              "label": "第09集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261115/12001_f4ef0ee7/index.m3u8",
+            "4": "https://v.lfthirtytwo.com/20261129/12652_753369a5/index.m3u8",
+            "5": "https://v.lfthirtytwo.com/20261130/12680_e731a507/index.m3u8",
+            "6": "https://v.lfthirtytwo.com/20261206/13048_ddc53932/index.m3u8",
+            "7": "https://v.lfthirtytwo.com/20261207/13126_e18bf3a2/index.m3u8",
+            "8": "https://v.lfthirtytwo.com/20261213/13395_03d0eec3/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          },
+          {
+            "ep": 8,
+            "label": "第09集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:00.828Z"
+    },
+    "4685": {
+      "vid": "4685",
+      "type": "movie",
+      "name": "神之乐团：赞歌",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-24/202611241795482528.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "《神之乐团》的续篇",
+      "director": [
+        "김형협"
+      ],
+      "cast": [
+        "박시후"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzy37-play.vip/20261124/3888_97250eb3/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:04.567Z"
+    },
+    "4687": {
+      "vid": "4687",
+      "type": "movie",
+      "name": "失乐园2026",
+      "poster": "https://p.lzp261118.com/upload/vod/20261125-1/be88747565d8b2ccd9f1366625ac2a08.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "影片讲述因九年前露营校车失踪事件失去孩子的母亲柳素英（金贤珠 饰），在九年后突然迎来已经长大的孩子归来，由此展开的神秘故事。故事涉及AI与虚拟现实元素：母亲曾利用AI程序“Child-13”在虚拟世",
+      "director": [
+        "延尚昊"
+      ],
+      "cast": [
+        "金贤珠",
+        "裴贤圣"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzy37-play.vip/20261125/3936_70fc5f04/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:22:01.513Z"
+    },
+    "4688": {
+      "vid": "4688",
+      "type": "movie",
+      "name": "高考，出题的秘密",
+      "poster": "https://p.lzp261118.com/upload/vod/20261125-1/e760c73ecf1dc1a607cb64f530712430.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "影片讲述偶然加入属于国家2级机密的高考出题委员团的国文教师孟宝蓝，在与外部隔离的集体宿舍生活中，经历了波澜壮阔的40天",
+      "director": [
+        "李勇在"
+      ],
+      "cast": [
+        "李先彬",
+        "刘宰明",
+        "金永敏",
+        "全锡浩",
+        "李仲玉",
+        "黄宝罗"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy30-play.com/20261125/62204_a07fbf14/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:58.709Z"
+    },
+    "4690": {
+      "vid": "4690",
+      "type": "series",
+      "name": "朝九晚六",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-25/202611251795614616.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "讲述一名长久埋首于工作而忽略爱情的女人，在遇到一名温柔体贴的男人后开始学习如何去爱，彼此在职场与生活中共同成长的故事。该剧改编自2021年华语剧集《理智派生活》",
+      "director": [
+        "李亨民",
+        "吴松禧"
+      ],
+      "cast": [
+        "朴敏英",
+        "陆星材",
+        "高洙",
+        "朱玄英",
+        "金美卿",
+        "崔智秀"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 6,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261125/12521_1632548e/index.m3u8",
+            "1": "https://v.lfthirtytwo.com/20261127/12556_39740551/index.m3u8",
+            "2": "https://v.lfthirtytwo.com/20261203/12851_62e7e627/index.m3u8",
+            "3": "https://v.lfthirtytwo.com/20261204/12945_7da94df4/index.m3u8",
+            "4": "https://v.lfthirtytwo.com/20261209/13246_2e8f624c/index.m3u8",
+            "5": "https://v.lfthirtytwo.com/20261211/13310_916f5500/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:35.548Z"
+    },
+    "4693": {
+      "vid": "4693",
+      "type": "series",
+      "name": "冬季时光",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-26/202611261795706298.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "财阀二少爷具胜赫与权伊贤曾是高中时期最亲密的挚友，明明深爱彼此，却因一场误会不欢而散。多年后意外重逢，胜赫为了家族斗争需要利用伊贤，急需金钱的伊贤被迫与他展开危险交易。没想到胜赫的哥哥镇赫也对伊贤产",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "内详"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 6,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy32-play.com/20261126/52945_fee1fd1f/index.m3u8",
+            "1": "https://cdn.yzzy32-play.com/20261126/52946_1bfa3e3d/index.m3u8",
+            "2": "https://cdn.yzzy31-play.com/20261203/29973_2b98e671/index.m3u8",
+            "3": "https://cdn.yzzy31-play.com/20261203/29974_08aa869c/index.m3u8",
+            "4": "https://svip.yzzy33-play.vip/20261210/24001_0091db9e/index.m3u8",
+            "5": "https://svip.yzzy33-play.vip/20261210/24002_150b0da1/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:48.049Z"
+    },
+    "4695": {
+      "vid": "4695",
+      "type": "series",
+      "name": "冬季2026",
+      "poster": "https://p.lzp261118.com/upload/vod/20261127-1/3384b44c7df94bbc4b7ed816798dfa1c.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "改编自同名小说。 时隔九年，具承赫与权李贤在一家与有组织犯罪有关的夜店“Nexus”中意外重逢。已成为夜店经理的具承赫，向身处恶劣工作环境中的权李贤步步紧逼，两人之间爆发了夹杂着昔日怨恨的激烈冲",
+      "director": [
+        "李顺音"
+      ],
+      "cast": [
+        "林煐岷",
+        "이동건"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 6,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261127/12554_cc460763/index.m3u8",
+            "1": "https://v.lfthirtytwo.com/20261127/12552_a0810860/index.m3u8",
+            "2": "https://v.lfthirtytwo.com/20261204/12917_8d239f57/index.m3u8",
+            "3": "https://v.lfthirtytwo.com/20261204/12919_9ac0bff1/index.m3u8",
+            "4": "https://v.lfthirtytwo.com/20261211/13315_ced4021d/index.m3u8",
+            "5": "https://v.lfthirtytwo.com/20261211/13312_c8bb24ec/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:29.174Z"
+    },
+    "4697": {
+      "vid": "4697",
+      "type": "series",
+      "name": "钢铁女人团3",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-11-27/202611271795772469.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "新赛季将挑战短道速滑",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "琴赛璐",
+        "薛仁雅",
+        "韩智贤",
+        "李多斌"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz28.com/20261127/18744_b87b3a4f/index.m3u8",
+            "1": "https://v.cdnlz28.com/20261204/19017_d387e6bf/index.m3u8",
+            "2": "https://v.cdnlz28.com/20261211/19288_0e3bc523/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:23.715Z"
+    },
+    "4698": {
+      "vid": "4698",
+      "type": "series",
+      "name": "恋爱兄妹2",
+      "poster": "https://p.lzp261118.com/upload/vod/20261127-1/f2742974e19c54fe28006db6ff340a50.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "兄妹姐弟聚在一起寻找彼此恋人的家庭干预恋爱真人秀",
+      "director": [
+        "李真姝"
+      ],
+      "cast": [
+        "韩惠珍",
+        "Code Kunst",
+        "曹薇娟",
+        "祖拿芬·汤拿",
+        "帕特里夏·伊翁比"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 5,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy31-play.com/20261128/29716_2963dbc5/index.m3u8",
+            "1": "https://cdn.yzzy31-play.com/20261128/29717_021b8947/index.m3u8",
+            "2": "https://player.yzzyvip-35.com/20261204/21861_d29ac33c/index.m3u8",
+            "3": "https://player.yzzyvip-35.com/20261204/21862_03c2e5ba/index.m3u8",
+            "4": "https://svip.yzzy33-play.vip/20261211/24015_b97ea58a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:32.166Z"
+    },
+    "4699": {
+      "vid": "4699",
+      "type": "series",
+      "name": "只是异性朋友",
+      "poster": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937207771.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松",
+      "director": [
+        "罗暎锡"
+      ],
+      "cast": [
+        "李瑞镇",
+        "韩志旼",
+        "金容建",
+        "朴正淑",
+        "俞定延",
+        "李周宪"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz28.com/20261129/18801_10edf910/index.m3u8",
+            "1": "https://v.cdnlz28.com/20261205/19062_5def52b2/index.m3u8",
+            "2": "https://v.cdnlz28.com/20261212/19343_815cd236/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:23:33.077Z"
+    },
+    "4702": {
+      "vid": "4702",
+      "type": "series",
+      "name": "RunTogether",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796355897.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "韩国演艺圈知名至亲好友车太铉与张赫组成“车张组合”共同担任MC。这是一档结合“跑步”与“旅行”的公路真人秀，两位主持人将在韩国各地边走边跑，发掘当地的隐藏美食、景点与人文故事",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "车太贤",
+        "张赫"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 4,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy32-play.com/20261204/53002_9d1ab62b/index.m3u8",
+            "1": "https://cdn.yzzy32-play.com/20261204/53003_46d75880/index.m3u8",
+            "2": "https://cdn.yzzy30-play.com/20261211/62822_a9d7939a/index.m3u8",
+            "3": "https://cdn.yzzy30-play.com/20261211/62821_6c975a95/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:38.205Z"
+    },
+    "4703": {
+      "vid": "4703",
+      "type": "series",
+      "name": "Run Together",
+      "poster": "https://p.lzp261118.com/upload/vod/20261204-1/5e210e82d7542398686482de0f438741.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "韩国演艺圈知名至亲好友车太铉与张赫组成“车张组合”共同担任MC。 &nb",
+      "director": [
+        "内详"
+      ],
+      "cast": [
+        "车太贤",
+        "张赫"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 4,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.cdnlz28.com/20261204/19000_a2f08ab3/index.m3u8",
+            "1": "https://v.cdnlz28.com/20261204/19001_f3acd013/index.m3u8",
+            "2": "https://v.cdnlz28.com/20261211/19277_4aaa2abe/index.m3u8",
+            "3": "https://v.cdnlz28.com/20261211/19278_b1b79c99/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:28.220Z"
+    },
+    "4704": {
+      "vid": "4704",
+      "type": "series",
+      "name": "唯妆至上2",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-04/202612041796377139.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国综艺",
+      "description": "",
+      "director": [
+        "未知"
+      ],
+      "cast": [
+        "金泰妍",
+        "金旼炡",
+        "张度妍",
+        "林娜琏",
+        "林允儿",
+        "郑瑄茉",
+        "徐玉",
+        "李思杯",
+        "李镇洙"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 7,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://svip.yzzy33-play.vip/20261204/23751_8b48e303/index.m3u8",
+            "2": "https://svip.yzzy33-play.vip/20261204/23748_d8bc5c8d/index.m3u8",
+            "3": "https://svip.yzzy33-play.vip/20261204/23749_9bd96e17/index.m3u8",
+            "4": "https://svip.yzzy33-play.vip/20261204/23750_e4ad3061/index.m3u8",
+            "5": "https://player.yzzyvip-35.com/20261211/22132_1f9caf93/index.m3u8",
+            "6": "https://player.yzzy37-play.vip/20261211/7536_a4b4a777/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:24:09.657Z"
+    },
+    "4705": {
+      "vid": "4705",
+      "type": "series",
+      "name": "天赋",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796482357.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "陷入低谷的教练（金宇彬 饰）意外获得特殊能力，拥有了精准预测棒球的天赋，于是他接下重任，率领一支战绩惨淡的高中球队逆袭夺胜。该剧改编自同名网漫",
+      "director": [
+        "金奎泰"
+      ],
+      "cast": [
+        "金宇彬",
+        "徐恩秀",
+        "林秀彬",
+        "韩时贤",
+        "徐现宇"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://cdn.yzzy31-play.com/20261205/30096_5bdfc895/index.m3u8",
+            "1": "https://svip.yzzy33-play.vip/20261206/23844_77ee059a/index.m3u8",
+            "2": "https://svip.yzzy33-play.vip/20261212/24087_5859953a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:42.505Z"
+    },
+    "4706": {
+      "vid": "4706",
+      "type": "series",
+      "name": "神之珠",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-05/202612051796484318.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事",
+      "director": [
+        "郑大允"
+      ],
+      "cast": [
+        "安普贤",
+        "李星民",
+        "尹筠相",
+        "金秀贤",
+        "河允庆"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261206/13055_bbb830d5/index.m3u8",
+            "1": "https://v.lfthirtytwo.com/20261207/13132_48ea7a58/index.m3u8",
+            "2": "https://v.lfthirtytwo.com/20261213/13406_129ea57a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:19:56.069Z"
+    },
+    "4707": {
+      "vid": "4707",
+      "type": "series",
+      "name": "天赋2026",
+      "poster": "https://p.lzp261118.com/upload/vod/20261206-1/cb6a22ee8fad9040011fed2d45c933d2.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "陷入低谷的教练（金宇彬 饰）意外获得特殊能力，拥有了精准预测棒球的天赋，于是他接下重任，率领一支战绩惨淡的高中球队逆袭夺胜。 该剧改编自同名网漫",
+      "director": [
+        "金奎泰"
+      ],
+      "cast": [
+        "金宇彬",
+        "徐恩秀",
+        "林秀彬",
+        "韩时贤",
+        "徐现宇"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 3,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 1,
+              "label": "第02集"
+            },
+            {
+              "ep": 2,
+              "label": "第03集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261206/13063_cc806374/index.m3u8",
+            "1": "https://v.lfthirtytwo.com/20261207/13127_ee487a2c/index.m3u8",
+            "2": "https://v.lfthirtytwo.com/20261212/13380_649e2b8a/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 1,
+            "label": "第02集"
+          },
+          {
+            "ep": 2,
+            "label": "第03集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:24.207Z"
+    },
+    "4713": {
+      "vid": "4713",
+      "type": "series",
+      "name": "梦响年代",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-11/202612111796977100.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天",
+      "director": [
+        "李允正"
+      ],
+      "cast": [
+        "宋慧乔",
+        "孔刘",
+        "金雪炫",
+        "车胜元",
+        "李荷妮",
+        "金正宇",
+        "罗文姬",
+        "金国熙"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 8,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            },
+            {
+              "ep": 3,
+              "label": "第04集"
+            },
+            {
+              "ep": 4,
+              "label": "第05集"
+            },
+            {
+              "ep": 5,
+              "label": "第06集"
+            },
+            {
+              "ep": 6,
+              "label": "第07集"
+            },
+            {
+              "ep": 7,
+              "label": "第08集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261211/13338_0da2dc1c/index.m3u8",
+            "3": "https://v.lfthirtytwo.com/20261211/13335_d5686c8d/index.m3u8",
+            "4": "https://v.lfthirtytwo.com/20261211/13334_daa6684d/index.m3u8",
+            "5": "https://v.lfthirtytwo.com/20261211/13333_76b73512/index.m3u8",
+            "6": "https://v.lfthirtytwo.com/20261211/13332_16051aa0/index.m3u8",
+            "7": "https://v.lfthirtytwo.com/20261211/13331_0d7e0012/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          },
+          {
+            "ep": 3,
+            "label": "第04集"
+          },
+          {
+            "ep": 4,
+            "label": "第05集"
+          },
+          {
+            "ep": 5,
+            "label": "第06集"
+          },
+          {
+            "ep": 6,
+            "label": "第07集"
+          },
+          {
+            "ep": 7,
+            "label": "第08集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:07.854Z"
+    },
+    "4714": {
+      "vid": "4714",
+      "type": "movie",
+      "name": "老板，禁止办公室恋爱",
+      "poster": "https://pic3.yzzyimg.online/upload/vod/2026-12-12/202612121797086658.jpg",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "最新韩剧",
+      "description": "四位各自经营事业的老板，聚到同一间共享办公室。一起工作的规则是：“禁止办公室恋爱”。无论工作方式还是待人态度，四个人都截然不同。然而，随着相处的时间越来越长，坐在隔壁的那位老板也渐渐让人无法忽视",
+      "director": [
+        "유환상"
+      ],
+      "cast": [
+        "池尹才",
+        "윤지현 Yoon Ji-hyun",
+        "곽건희 Kwak Geon-hee",
+        "임정규 Jeong-gyu"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "快播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "第01集"
+            }
+          ],
+          "m3u8": {
+            "0": "https://v.lfthirtytwo.com/20261212/13378_ceec6dca/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "快播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "第01集"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:20:21.599Z"
+    },
+    "4715": {
+      "vid": "4715",
+      "type": "movie",
+      "name": "终极面试2026",
+      "poster": "https://p.lzp261211.com/upload/vod/20261213-1/de49821f9b74b584c2e65a692f9e1ad2.webp",
+      "year": "2026",
+      "area": "韩国",
+      "typeTag": "韩国电影",
+      "description": "讲述了六名应聘者进入一家全球IT公司参加最终面试，并被安排进行团队辩论以决出最终胜出者的心理悬疑故事",
+      "director": [
+        "金郑勋"
+      ],
+      "cast": [
+        "赵怡贤",
+        "金载原",
+        "申承浩",
+        "姜有皙",
+        "郭东延",
+        "裴康喜"
+      ],
+      "lines": [
+        {
+          "sid": 0,
+          "name": "云播资源",
+          "count": 1,
+          "eps": [
+            {
+              "ep": 0,
+              "label": "HD中字"
+            }
+          ],
+          "m3u8": {
+            "0": "https://player.yzzy37-play.vip/20261213/7635_c37f3680/index.m3u8"
+          }
+        }
+      ],
+      "line": {
+        "sid": 0,
+        "name": "云播资源",
+        "eps": [
+          {
+            "ep": 0,
+            "label": "HD中字"
+          }
+        ]
+      },
+      "detailAt": "2026-12-13T13:21:53.130Z"
+    }
+  },
+  "catalogs": {
+    "1": [
+      "4570",
+      "4706",
+      "4681",
+      "4678",
+      "4638",
+      "4714",
+      "4707",
+      "4623",
+      "4597",
+      "4705",
+      "4671",
+      "4547",
+      "4595",
+      "4713",
+      "376",
+      "4664",
+      "4695",
+      "4690",
+      "4663",
+      "4693"
+    ],
+    "2": [
+      "4715",
+      "4379",
+      "4688",
+      "4687",
+      "4685",
+      "4679",
+      "4674",
+      "4670",
+      "4666",
+      "4657",
+      "4656",
+      "4651",
+      "4649",
+      "4254",
+      "4644",
+      "4635",
+      "4606",
+      "4596",
+      "4591",
+      "4592"
+    ],
+    "3": [
+      "1",
+      "4640",
+      "56",
+      "147",
+      "4648",
+      "4699",
+      "4680",
+      "4613",
+      "3",
+      "4612",
+      "13",
+      "4704",
+      "4611",
+      "4697",
+      "4703",
+      "4698",
+      "4702",
+      "2062",
+      "1962",
+      "4329"
+    ],
+    "4": [
+      "4608",
+      "4550",
+      "4568",
+      "4282",
+      "4149",
+      "4138",
+      "4077",
+      "4064",
+      "3933",
+      "3932",
+      "3494",
+      "1299",
+      "1872",
+      "1975",
+      "469",
+      "2694",
+      "2579",
+      "2404",
+      "2380",
+      "2220"
+    ]
+  }
+}

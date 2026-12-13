@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第74集 · 云播资源",
+      "url": "https://cdn.yzzy31-play.com/20261209/30243_630571ee/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4595-73"
+      }
+    }
+  ]
+}

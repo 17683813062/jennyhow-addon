@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "jennyhow_2694",
+    "type": "movie",
+    "name": "柔美的细胞小将(电影版)",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2024-07-21/17215573131.jpg"
+    },
+    "description": "讲述的是美幸福的全知细胞视角计划。 />",
+    "releaseInfo": "2024",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "金多喜"
+      },
+      {
+        "role": "主演",
+        "name": "A-yeong, Shin Beom-sik, 安英美, 文善映"
+      }
+    ]
+  }
+}

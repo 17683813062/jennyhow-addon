@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "第01集 · 云播资源",
+      "url": "https://svip.yzzy33-play.vip/20260811/16997_a49ffb16/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4595-0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "曹政奭「中字」 · 云播资源",
+      "url": "https://player.yzzyvip-35.com/20260828/15087_3dba880b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4611-0"
+      }
+    }
+  ]
+}

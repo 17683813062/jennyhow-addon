@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_2062",
+    "type": "series",
+    "name": "环环相扣的老故事",
+    "poster": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+    },
+    "description": "环环相扣的老故事",
+    "releaseInfo": "2021",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "内详"
+      },
+      {
+        "role": "主演",
+        "name": "张铉诚, 张度妍, 张圣圭"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_2062_e0",
+        "title": "E32",
+        "season": 1,
+        "episode": 1,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+      },
+      {
+        "id": "jennyhow_2062_e96",
+        "title": "E247.261112",
+        "season": 1,
+        "episode": 97,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+      },
+      {
+        "id": "jennyhow_2062_e97",
+        "title": "E248.261119",
+        "season": 1,
+        "episode": 98,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+      },
+      {
+        "id": "jennyhow_2062_e98",
+        "title": "E249.261126",
+        "season": 1,
+        "episode": 99,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+      },
+      {
+        "id": "jennyhow_2062_e99",
+        "title": "E250.261203",
+        "season": 1,
+        "episode": 100,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+      },
+      {
+        "id": "jennyhow_2062_e100",
+        "title": "E251.261210",
+        "season": 1,
+        "episode": 101,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20220618-1/7518c9091793b18211a93a4433f96cd9.jpg"
+      }
+    ]
+  }
+}

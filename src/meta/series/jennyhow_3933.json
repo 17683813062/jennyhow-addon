@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_3933",
+    "type": "series",
+    "name": "奇妙萌可 第一季",
+    "poster": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+    },
+    "description": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+    "releaseInfo": "2020",
+    "country": "韩国",
+    "genres": [
+      "韩国动漫"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "장성"
+      },
+      {
+        "role": "主演",
+        "name": "이지현, /, 조경이, /, 신용우, /, 严相贤, /, 장예나, /, 이보희, /, 김은아, /, 김현욱, /, 김명준"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_3933_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+      },
+      {
+        "id": "jennyhow_3933_e21",
+        "title": "第22集",
+        "season": 1,
+        "episode": 22,
+        "overview": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+      },
+      {
+        "id": "jennyhow_3933_e22",
+        "title": "第23集",
+        "season": 1,
+        "episode": 23,
+        "overview": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+      },
+      {
+        "id": "jennyhow_3933_e23",
+        "title": "第24集",
+        "season": 1,
+        "episode": 24,
+        "overview": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+      },
+      {
+        "id": "jennyhow_3933_e24",
+        "title": "第25集",
+        "season": 1,
+        "episode": 25,
+        "overview": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+      },
+      {
+        "id": "jennyhow_3933_e25",
+        "title": "第26集",
+        "season": 1,
+        "episode": 26,
+        "overview": "t;p> 《캐치! 티니핑》은 삼지애니메이션이 만든 애니메이션으로, 2020년 3월 매주 목요일 오후 5시",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220415-1/c48c3709f80a700ec6a708d05ceb8c02.jpg"
+      }
+    ]
+  }
+}

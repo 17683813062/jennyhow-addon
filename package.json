@@ -1,0 +1,15 @@
+{
+  "name": "jennyhow-addon",
+  "version": "1.1.0",
+  "description": "韩小圈影视 — 零后端依赖的 Stremio 静态插件（播放地址直连 CDN，无需代理与服务器）",
+  "private": true,
+  "scripts": {
+    "sync": "node tools/sync.js --out src --cats 1,2,3,4 --pages 1 --per-cat 20 --head-eps 1 --tail-eps 5 --interval 1400",
+    "sync:dry": "node tools/sync.js --out src --dry",
+    "check": "node tools/sync.js --out src --check",
+    "assets": "node tools/make-assets.js",
+    "verify": "node tools/verify.js src",
+    "publish": "node tools/publish.js --repo 17683813062/jennyhow-addon"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_3",
+    "type": "series",
+    "name": "我独自生活",
+    "poster": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+    },
+    "description": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+    "releaseInfo": "2013",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "李智善"
+      },
+      {
+        "role": "主演",
+        "name": "卢洪哲, Defconn, 金泰元, 金光奎, 徐仁国, 李成宰, 安七炫, 梁耀燮, 滑川康男, 金永健, 李太坤, 金烔完, 黄致列"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_3_e0",
+        "title": "20220107期",
+        "season": 1,
+        "episode": 1,
+        "overview": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+      },
+      {
+        "id": "jennyhow_3_e263",
+        "title": "第673集",
+        "season": 1,
+        "episode": 264,
+        "overview": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+      },
+      {
+        "id": "jennyhow_3_e264",
+        "title": "第674集",
+        "season": 1,
+        "episode": 265,
+        "overview": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+      },
+      {
+        "id": "jennyhow_3_e265",
+        "title": "第675集",
+        "season": 1,
+        "episode": 266,
+        "overview": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+      },
+      {
+        "id": "jennyhow_3_e266",
+        "title": "第676集",
+        "season": 1,
+        "episode": 267,
+        "overview": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+      },
+      {
+        "id": "jennyhow_3_e267",
+        "title": "第677集",
+        "season": 1,
+        "episode": 268,
+        "overview": "《我独自生活》是由韩国MBC电视台新年播放的特辑《男人的独居时代》改名进行播出的，于2013年3月22日首播",
+        "thumbnail": "https://img.lzzyimg.com/upload/vod/20220508-1/4a89445276401adc639aa6ce65ce5d8d.jpg"
+      }
+    ]
+  }
+}

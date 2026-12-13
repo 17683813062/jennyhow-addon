@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第37集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261207/13162_3f692f48/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4570-36"
+      }
+    }
+  ]
+}

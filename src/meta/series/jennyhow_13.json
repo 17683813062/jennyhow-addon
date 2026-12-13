@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_13",
+    "type": "series",
+    "name": "惠‘s CLUB",
+    "poster": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+    },
+    "description": "惠‘s CLUB",
+    "releaseInfo": "2024",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "内详"
+      },
+      {
+        "role": "主演",
+        "name": "李惠利"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_13_e0",
+        "title": "20250301珉豪",
+        "season": 1,
+        "episode": 1,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+      },
+      {
+        "id": "jennyhow_13_e38",
+        "title": "20260925蔡秀彬、金英光",
+        "season": 1,
+        "episode": 39,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+      },
+      {
+        "id": "jennyhow_13_e39",
+        "title": "20261016成韩彬",
+        "season": 1,
+        "episode": 40,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+      },
+      {
+        "id": "jennyhow_13_e40",
+        "title": "20261114尹净汉",
+        "season": 1,
+        "episode": 41,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+      },
+      {
+        "id": "jennyhow_13_e41",
+        "title": "20261120朴秀荣",
+        "season": 1,
+        "episode": 42,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+      },
+      {
+        "id": "jennyhow_13_e42",
+        "title": "20261211徐恩秀、金宇彬",
+        "season": 1,
+        "episode": 43,
+        "overview": "",
+        "thumbnail": "https://viptulz.com/upload/vod/20250301-1/1f0d162c06a8ec88c4f47bd1aa966670.jpg"
+      }
+    ]
+  }
+}

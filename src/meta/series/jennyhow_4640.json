@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4640",
+    "type": "series",
+    "name": "大富翁世界旅行4",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+    },
+    "description": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "未知"
+      },
+      {
+        "role": "主演",
+        "name": "Pani Bottle, 郭俊彬, 李沅知, 卢洪哲, 李准"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4640_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+      },
+      {
+        "id": "jennyhow_4640_e3",
+        "title": "第04集",
+        "season": 1,
+        "episode": 4,
+        "overview": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+      },
+      {
+        "id": "jennyhow_4640_e4",
+        "title": "第05集",
+        "season": 1,
+        "episode": 5,
+        "overview": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+      },
+      {
+        "id": "jennyhow_4640_e5",
+        "title": "第06集",
+        "season": 1,
+        "episode": 6,
+        "overview": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+      },
+      {
+        "id": "jennyhow_4640_e6",
+        "title": "第07集",
+        "season": 1,
+        "episode": 7,
+        "overview": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+      },
+      {
+        "id": "jennyhow_4640_e7",
+        "title": "第08集",
+        "season": 1,
+        "episode": 8,
+        "overview": "延续了前三季的“大富翁”棋盘游戏概念，嘉宾们通过掷骰子决定旅行路线和任务，展开一场充满不确定性的环球冒险",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2026-10-18/202610181792299746.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_1",
+    "type": "series",
+    "name": "惊人的星期六",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+    },
+    "description": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+    "releaseInfo": "2018",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "未知"
+      },
+      {
+        "role": "主演",
+        "name": "申东烨, 李惠利, 郑韩海, 朴娜莱, 金起范, 文世允, 禹智皓"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_1_e0",
+        "title": "20220101期",
+        "season": 1,
+        "episode": 1,
+        "overview": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+      },
+      {
+        "id": "jennyhow_1_e245",
+        "title": "20261114期",
+        "season": 1,
+        "episode": 246,
+        "overview": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+      },
+      {
+        "id": "jennyhow_1_e246",
+        "title": "20261121期",
+        "season": 1,
+        "episode": 247,
+        "overview": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+      },
+      {
+        "id": "jennyhow_1_e247",
+        "title": "20261128期",
+        "season": 1,
+        "episode": 248,
+        "overview": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+      },
+      {
+        "id": "jennyhow_1_e248",
+        "title": "20261205期",
+        "season": 1,
+        "episode": 249,
+        "overview": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+      },
+      {
+        "id": "jennyhow_1_e249",
+        "title": "20261212期",
+        "season": 1,
+        "episode": 250,
+        "overview": "这是一档结 。由申东烨、SHINee ，李惠利、朴娜莱文世允",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-02/16488363220.jpg"
+      }
+    ]
+  }
+}

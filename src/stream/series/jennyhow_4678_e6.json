@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "第07集 · 快播资源",
+      "url": "https://v.lfthirtytwo.com/20261212/13360_7dc2a37e/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-4678-6"
+      }
+    }
+  ]
+}

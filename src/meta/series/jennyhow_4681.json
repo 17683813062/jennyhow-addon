@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_4681",
+    "type": "series",
+    "name": "文武2026",
+    "poster": {
+      "type": "poster",
+      "url": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+    },
+    "description": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+    "releaseInfo": "2026",
+    "country": "韩国",
+    "genres": [
+      "最新韩剧"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "金英祖"
+      },
+      {
+        "role": "主演",
+        "name": "李贤旭, 张赫, 金康宇, 朴成雄, 郑雄仁, 赵成夏, 吴承勋, 梁玄敏, 白成铉, 崔秀琳, 林湖, 金道贤, 李智勋"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_4681_e0",
+        "title": "第01集",
+        "season": 1,
+        "episode": 1,
+        "overview": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+      },
+      {
+        "id": "jennyhow_4681_e4",
+        "title": "第05集",
+        "season": 1,
+        "episode": 5,
+        "overview": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+      },
+      {
+        "id": "jennyhow_4681_e5",
+        "title": "第06集",
+        "season": 1,
+        "episode": 6,
+        "overview": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+      },
+      {
+        "id": "jennyhow_4681_e6",
+        "title": "第07集",
+        "season": 1,
+        "episode": 7,
+        "overview": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+      },
+      {
+        "id": "jennyhow_4681_e7",
+        "title": "第08集",
+        "season": 1,
+        "episode": 8,
+        "overview": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+      },
+      {
+        "id": "jennyhow_4681_e8",
+        "title": "第09集",
+        "season": 1,
+        "episode": 9,
+        "overview": "KBS大河剧《大王文武》，300亿大制作，该剧是一部以2023年至2024年播出的《高丽契丹战争》结束约两年后为背景的史剧",
+        "thumbnail": "https://p.lzp261118.com/upload/vod/20261115-1/80cd645019d406e0f39538961469e91b.webp"
+      }
+    ]
+  }
+}

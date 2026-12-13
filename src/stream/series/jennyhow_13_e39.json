@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "快播资源",
+      "title": "20261016成韩彬 · 快播资源",
+      "url": "https://v.cdnlz28.com/20261016/17052_b3b81b76/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "bingeGroup": "jennyhow-13-39"
+      }
+    }
+  ]
+}

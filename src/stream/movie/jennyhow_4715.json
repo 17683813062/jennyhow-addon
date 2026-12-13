@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "云播资源",
+      "title": "终极面试2026 (2026) · 云播资源",
+      "url": "https://player.yzzy37-play.vip/20261213/7635_c37f3680/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

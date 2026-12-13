@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "jennyhow_147",
+    "type": "series",
+    "name": "闲着干嘛呢",
+    "poster": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+    },
+    "background": {
+      "type": "poster",
+      "url": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+    },
+    "description": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+    "releaseInfo": "2022",
+    "country": "韩国",
+    "genres": [
+      "韩国综艺"
+    ],
+    "credits": [
+      {
+        "role": "导演",
+        "name": "金泰浩"
+      },
+      {
+        "role": "主演",
+        "name": "刘在锡, 李孝利"
+      }
+    ],
+    "videos": [
+      {
+        "id": "jennyhow_147_e0",
+        "title": "20220402期",
+        "season": 1,
+        "episode": 1,
+        "overview": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+      },
+      {
+        "id": "jennyhow_147_e220",
+        "title": "20261114期",
+        "season": 1,
+        "episode": 221,
+        "overview": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+      },
+      {
+        "id": "jennyhow_147_e221",
+        "title": "20261121期",
+        "season": 1,
+        "episode": 222,
+        "overview": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+      },
+      {
+        "id": "jennyhow_147_e222",
+        "title": "20261128期",
+        "season": 1,
+        "episode": 223,
+        "overview": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+      },
+      {
+        "id": "jennyhow_147_e223",
+        "title": "20261205期",
+        "season": 1,
+        "episode": 224,
+        "overview": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+      },
+      {
+        "id": "jennyhow_147_e224",
+        "title": "20261212期",
+        "season": 1,
+        "episode": 225,
+        "overview": "起合作的MBC新综艺《闲着干嘛呢？，节目将在过去《无限挑战》播出的时间段每周六下午6点播出",
+        "thumbnail": "https://pic3.yzzyimg.online/upload/vod/2022-04-09/16495021140.jpg"
+      }
+    ]
+  }
+}
