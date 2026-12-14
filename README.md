@@ -7,7 +7,17 @@
 
 ## 📍 在线地址（全部）
 
-### 插件地址
+### 所有插件统一地址（推荐）
+
+全部影视插件已合并进同一仓库 `movie-hub`，完整汇总见 `movie-hub/README.md`：
+
+| 插件 | manifest.json 地址 |
+|---|---|
+| 橘子TV · 实时影视 ⭐ | `https://17683813062.github.io/movie-hub/juzitv87/manifest.json` |
+| 韩小圈影视（本插件） | `https://17683813062.github.io/movie-hub/jennyhow/manifest.json` |
+| 静态插件示例 | `https://17683813062.github.io/movie-hub/demo/manifest.json` |
+
+### 本插件地址（旧仓库，仍可用）
 
 | 用途 | 地址 |
 |---|---|
